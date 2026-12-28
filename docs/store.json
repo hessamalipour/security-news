@@ -1,0 +1,1882 @@
+{
+"items": {
+"BleepingComputer|https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": {
+"cves": [],
+"date": "2026-12-28T13:28:56+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+"source": "BleepingComputer",
+"title": "Microsoft Teams now lets admins block custom file extensions"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": {
+"cves": [],
+"date": "2026-12-28T14:39:18+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+"source": "BleepingComputer",
+"title": "Microsoft to disable Exchange Online basic auth by default in January"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
+"cves": [],
+"date": "2026-12-28T12:23:41+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+"source": "BleepingComputer",
+"title": "Academic publishing giant Springer Nature hit by cyberattack"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": {
+"cves": [],
+"date": "2026-12-28T15:23:54+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+"source": "BleepingComputer",
+"title": "Anthropic removes Claude app system scanner after privacy backlash"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": {
+"cves": [],
+"date": "2026-12-26T15:32:34+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"source": "BleepingComputer",
+"title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
+"cves": [],
+"date": "2026-12-25T15:21:32+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"source": "BleepingComputer",
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
+"cves": [],
+"date": "2026-12-28T19:59:35+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+"source": "BleepingComputer",
+"title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
+"cves": [],
+"date": "2026-12-26T14:31:40+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+"source": "BleepingComputer",
+"title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+"cves": [],
+"date": "2026-12-24T14:00:43+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+"source": "BleepingComputer",
+"title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": {
+"cves": [],
+"date": "2026-12-28T15:45:22+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"source": "BleepingComputer",
+"title": "Mistral AI discloses breach, asks users to rotate credentials"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
+"cves": [],
+"date": "2026-12-26T16:49:38+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"source": "BleepingComputer",
+"title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+"cves": [],
+"date": "2026-12-24T13:02:50+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"source": "BleepingComputer",
+"title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
+"cves": [],
+"date": "2026-12-27T15:37:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+"source": "BleepingComputer",
+"title": "Rogers warns of data breach impacting internet and TV customers"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
+"cves": [],
+"date": "2026-12-24T20:35:45+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"source": "BleepingComputer",
+"title": "Singapore healthcare data breach impacts 1.1 million people"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
+"cves": [],
+"date": "2026-12-27T16:40:59+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+"source": "BleepingComputer",
+"title": "Vodafone data breach exposes banking details of some UK customers"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-123821/": {
+"cves": [
+"CVE-2026-123821",
+"CVE-2026-123823"
+],
+"date": "2026-12-23T10:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-123821/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in DRIMO CMS software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-127144/": {
+"cves": [
+"CVE-2026-127144"
+],
+"date": "2026-12-15T10:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-127144/",
+"source": "CERT Polska",
+"title": "Vulnerability in djangorestframework-datatables software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-132058/": {
+"cves": [
+"CVE-2026-132058"
+],
+"date": "2026-12-18T13:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-132058/",
+"source": "CERT Polska",
+"title": "Vulnerability in Perfex CRM software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-133931/": {
+"cves": [
+"CVE-2026-133931",
+"CVE-2026-133933",
+"CVE-2026-137790"
+],
+"date": "2026-12-21T10:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-133931/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in ResourceSpace CMS software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-141174/": {
+"cves": [
+"CVE-2026-141174",
+"CVE-2026-141179",
+"CVE-2026-148632"
+],
+"date": "2026-12-21T12:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-141174/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in qcadoo MES software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-144751/": {
+"cves": [
+"CVE-2026-144751",
+"CVE-2026-151211",
+"CVE-2026-151215"
+],
+"date": "2026-12-22T11:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-144751/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in Sylius software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-147450/": {
+"cves": [
+"CVE-2026-147450",
+"CVE-2026-147451"
+],
+"date": "2026-12-15T11:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-147450/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in LMS software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-149663/": {
+"cves": [
+"CVE-2026-149663"
+],
+"date": "2026-12-28T10:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-149663/",
+"source": "CERT Polska",
+"title": "Vulnerability in Wing FTP Server software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-150101/": {
+"cves": [
+"CVE-2026-150101",
+"CVE-2026-150102",
+"CVE-2026-151466"
+],
+"date": "2026-12-22T10:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-150101/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in yii2-grid software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-151669/": {
+"cves": [
+"CVE-2026-151669",
+"CVE-2026-151670"
+],
+"date": "2026-12-15T14:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-151669/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in Mailgoose software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-153756/": {
+"cves": [
+"CVE-2026-153756",
+"CVE-2026-153758"
+],
+"date": "2026-12-28T13:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-153756/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in Invoice Ninja software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-154209/": {
+"cves": [
+"CVE-2026-154209",
+"CVE-2026-154210",
+"CVE-2026-154212"
+],
+"date": "2026-12-18T08:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-154209/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in SiBionics GS3 CGM software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-154243/": {
+"cves": [
+"CVE-2026-154243",
+"CVE-2026-154246"
+],
+"date": "2026-12-18T09:55:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-154243/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in Sinocare iCan i3 CGM software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/csirt-bughunting/": {
+"cves": [],
+"date": "2026-12-16T11:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/csirt-bughunting/",
+"source": "CERT Polska",
+"title": "Finding vulnerabilities in CSIRT tools with kosa"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-0342": {
+"cves": [
+"CVE-2022-0342"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+"source": "CISA KEV",
+"title": "EXPLOITED: Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-26771": {
+"cves": [
+"CVE-2022-26771"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+"source": "CISA KEV",
+"title": "EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-32793": {
+"cves": [
+"CVE-2022-32793"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+"source": "CISA KEV",
+"title": "EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2023-45648": {
+"cves": [
+"CVE-2023-45648"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+"source": "CISA KEV",
+"title": "EXPLOITED: Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-25608": {
+"cves": [
+"CVE-2024-25608"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+"source": "CISA KEV",
+"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Open Redirect Vulnerability (fix due 2026-12-30)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-3157": {
+"cves": [
+"CVE-2024-3157"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+"source": "CISA KEV",
+"title": "EXPLOITED: Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability (fix due 2026-12-30)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-37152": {
+"cves": [
+"CVE-2024-37152"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+"source": "CISA KEV",
+"title": "EXPLOITED: Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-38474": {
+"cves": [
+"CVE-2024-38474"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+"source": "CISA KEV",
+"title": "EXPLOITED: Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-29927": {
+"cves": [
+"CVE-2025-29927"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+"source": "CISA KEV",
+"title": "EXPLOITED: Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4123": {
+"cves": [
+"CVE-2025-4123"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+"source": "CISA KEV",
+"title": "EXPLOITED: Grafana Grafana - Grafana Cross-Site Scripting and Open Redirect Vulnerability (fix due 2026-12-30)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4388": {
+"cves": [
+"CVE-2025-4388"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+"source": "CISA KEV",
+"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4576": {
+"cves": [
+"CVE-2025-4576"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+"source": "CISA KEV",
+"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-46337": {
+"cves": [
+"CVE-2025-46337"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+"source": "CISA KEV",
+"title": "EXPLOITED: ADOdb ADOdb - ADOdb SQL Injection Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-54249": {
+"cves": [
+"CVE-2025-54249"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+"source": "CISA KEV",
+"title": "EXPLOITED: Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability (fix due 2026-12-30)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-120017": {
+"cves": [
+"CVE-2026-120017"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+"source": "CISA KEV",
+"title": "EXPLOITED: SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-123903": {
+"cves": [
+"CVE-2026-123903"
+],
+"date": "2026-12-15T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+"source": "CISA KEV",
+"title": "EXPLOITED: Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability (fix due 2026-12-18)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-125615": {
+"cves": [
+"CVE-2026-125615"
+],
+"date": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+"source": "CISA KEV",
+"title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability (fix due 2026-12-26)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-131524": {
+"cves": [
+"CVE-2026-131524"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+"source": "CISA KEV",
+"title": "EXPLOITED: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-133146": {
+"cves": [
+"CVE-2026-133146"
+],
+"date": "2026-12-17T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+"source": "CISA KEV",
+"title": "EXPLOITED: Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (fix due 2026-12-20)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-138442": {
+"cves": [
+"CVE-2026-138442"
+],
+"date": "2026-12-22T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"source": "CISA KEV",
+"title": "EXPLOITED: ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability (fix due 2026-12-25)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-142119": {
+"cves": [
+"CVE-2026-142119"
+],
+"date": "2026-12-15T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+"source": "CISA KEV",
+"title": "EXPLOITED: ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (fix due 2026-12-18)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-142383": {
+"cves": [
+"CVE-2026-142383"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+"source": "CISA KEV",
+"title": "EXPLOITED: Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-144980": {
+"cves": [
+"CVE-2026-144980"
+],
+"date": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+"source": "CISA KEV",
+"title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability (fix due 2026-12-26)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-145459": {
+"cves": [
+"CVE-2026-145459"
+],
+"date": "2026-12-22T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+"source": "CISA KEV",
+"title": "EXPLOITED: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability (fix due 2026-12-25)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-145705": {
+"cves": [
+"CVE-2026-145705"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+"source": "CISA KEV",
+"title": "EXPLOITED: Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146857": {
+"cves": [
+"CVE-2026-146857"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146859": {
+"cves": [
+"CVE-2026-146859"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146868": {
+"cves": [
+"CVE-2026-146868"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146879": {
+"cves": [
+"CVE-2026-146879"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146888": {
+"cves": [
+"CVE-2026-146888"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-151754": {
+"cves": [
+"CVE-2026-151754"
+],
+"date": "2026-12-17T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+"source": "CISA KEV",
+"title": "EXPLOITED: Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability (fix due 2026-12-20)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152070": {
+"cves": [
+"CVE-2026-152070"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+"source": "CISA KEV",
+"title": "EXPLOITED: Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability (fix due 2027-01-01)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152079": {
+"cves": [
+"CVE-2026-152079"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+"source": "CISA KEV",
+"title": "EXPLOITED: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability (fix due 2027-01-01)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-154269": {
+"cves": [
+"CVE-2026-154269"
+],
+"date": "2026-12-17T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+"source": "CISA KEV",
+"title": "EXPLOITED: Drupal Core - Drupal Core Missing Authorization Vulnerability (fix due 2026-12-20)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155111": {
+"cves": [
+"CVE-2026-155111"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155112": {
+"cves": [
+"CVE-2026-155112"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155117": {
+"cves": [
+"CVE-2026-155117"
+],
+"date": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+"source": "CISA KEV",
+"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-156441": {
+"cves": [
+"CVE-2026-156441"
+],
+"date": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+"source": "CISA KEV",
+"title": "EXPLOITED: Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (fix due 2026-12-26)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-156442": {
+"cves": [
+"CVE-2026-156442"
+],
+"date": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+"source": "CISA KEV",
+"title": "EXPLOITED: Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (fix due 2026-12-26)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-41225": {
+"cves": [
+"CVE-2026-41225"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+"source": "CISA KEV",
+"title": "EXPLOITED: F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-58072": {
+"cves": [
+"CVE-2026-58072"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+"source": "CISA KEV",
+"title": "EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-58073": {
+"cves": [
+"CVE-2026-58073"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+"source": "CISA KEV",
+"title": "EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-86934": {
+"cves": [
+"CVE-2026-86934"
+],
+"date": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+"source": "CISA KEV",
+"title": "EXPLOITED: Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (fix due 2026-12-19)"
+},
+"Check Point Research|https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/": {
+"cves": [],
+"date": "2026-12-21T17:23:50+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+"source": "Check Point Research",
+"title": "21st December– Threat Intelligence Report"
+},
+"Check Point Research|https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/": {
+"cves": [],
+"date": "2026-12-28T14:50:18+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+"source": "Check Point Research",
+"title": "28th December– Threat Intelligence Report"
+},
+"Check Point Research|https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/": {
+"cves": [
+"CVE-2026-142748"
+],
+"date": "2026-12-16T15:07:30+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+"source": "Check Point Research",
+"title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/": {
+"cves": [],
+"date": "2026-12-23T09:06:57+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+"source": "Help Net Security",
+"title": "Google DeepMind adds security checks between AI agents and their actions"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/": {
+"cves": [],
+"date": "2026-12-23T09:18:19+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+"source": "Help Net Security",
+"title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/": {
+"cves": [],
+"date": "2026-12-23T09:58:27+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+"source": "Help Net Security",
+"title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/": {
+"cves": [],
+"date": "2026-12-24T05:30:29+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+"source": "Help Net Security",
+"title": "Healthcare has the worst record on identity recovery testing"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/": {
+"cves": [],
+"date": "2026-12-24T05:00:27+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+"source": "Help Net Security",
+"title": "Mobile phishing on employee devices is up 380%"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/": {
+"cves": [],
+"date": "2026-12-24T06:00:09+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+"source": "Help Net Security",
+"title": "Cybercriminals find new ways to weaponize AI in Android malware"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/": {
+"cves": [],
+"date": "2026-12-28T05:30:31+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+"source": "Help Net Security",
+"title": "CISOs on when to trust AI, which flaws need fixing first and where money should go"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/": {
+"cves": [],
+"date": "2026-12-28T06:00:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+"source": "Help Net Security",
+"title": "Companies give AI agents human-level access, often without a key security control"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/": {
+"cves": [],
+"date": "2026-12-28T06:30:17+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+"source": "Help Net Security",
+"title": "Free open-source scanner finds AWS roles that can make themselves admin"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/": {
+"cves": [],
+"date": "2026-12-28T05:00:31+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+"source": "Help Net Security",
+"title": "The old data you delete today could be what AI needs tomorrow"
+},
+"Niebezpiecznik|https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/": {
+"cves": [],
+"date": "2026-12-22T13:09:44+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/",
+"source": "Niebezpiecznik",
+"title": "Atak na 1Password to cenna lekcja, ale wnioski z niej są inne niż sądzicie"
+},
+"Niebezpiecznik|https://niebezpiecznik.pl/post/co-mozna-znalezc-w-twojej-infrastrukturze-zanim-ty-to-zauwazysz/": {
+"cves": [],
+"date": "2026-12-23T09:20:53+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://niebezpiecznik.pl/post/co-mozna-znalezc-w-twojej-infrastrukturze-zanim-ty-to-zauwazysz/",
+"source": "Niebezpiecznik",
+"title": "Co można znaleźć w Twojej infrastrukturze, zanim Ty to zauważysz?"
+},
+"Niebezpiecznik|https://niebezpiecznik.pl/post/ustawa-o-weryfikacji-wieku-na-stronach-porno-ani-jeden-posel-nie-byl-przeciw/": {
+"cves": [],
+"date": "2026-12-21T11:24:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://niebezpiecznik.pl/post/ustawa-o-weryfikacji-wieku-na-stronach-porno-ani-jeden-posel-nie-byl-przeciw/",
+"source": "Niebezpiecznik",
+"title": "Ustawa o weryfikacji wieku na stronach porno &#8211; ani jeden poseł nie był przeciw"
+},
+"Niebezpiecznik|https://niebezpiecznik.pl/post/zostal-ci-budzet-szkoleniowy-do-wydania-na-2026-nie-pozwol-mu-przepasc-kup-vouchery-niebezpiecznika/": {
+"cves": [],
+"date": "2026-12-22T15:31:09+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://niebezpiecznik.pl/post/zostal-ci-budzet-szkoleniowy-do-wydania-na-2026-nie-pozwol-mu-przepasc-kup-vouchery-niebezpiecznika/",
+"source": "Niebezpiecznik",
+"title": "Został Ci budżet szkoleniowy do wydania na 2026? Nie pozwól mu przepaść! Kup vouchery Niebezpiecznika!"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33636": {
+"cves": [],
+"date": "2026-12-18T01:04:20+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33636",
+"source": "SANS ISC",
+"title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33640": {
+"cves": [],
+"date": "2026-12-18T03:05:10+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33640",
+"source": "SANS ISC",
+"title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33642": {
+"cves": [],
+"date": "2026-12-21T02:05:17+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33642",
+"source": "SANS ISC",
+"title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33644": {
+"cves": [],
+"date": "2026-12-21T12:07:47+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33644",
+"source": "SANS ISC",
+"title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33646": {
+"cves": [],
+"date": "2026-12-22T02:00:02+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33646",
+"source": "SANS ISC",
+"title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33648": {
+"cves": [],
+"date": "2026-12-22T06:48:16+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://isc.sans.edu/diary/rss/33648",
+"source": "SANS ISC",
+"title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33650": {
+"cves": [],
+"date": "2026-12-23T08:24:03+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33650",
+"source": "SANS ISC",
+"title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33652": {
+"cves": [],
+"date": "2026-12-23T02:00:02+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33652",
+"source": "SANS ISC",
+"title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33654": {
+"cves": [],
+"date": "2026-12-25T10:15:10+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33654",
+"source": "SANS ISC",
+"title": "Wireshark's Distribution Feature, (Fri, Dec 25th)"
+},
+"SANS ISC|https://isc.sans.edu/diary/rss/33656": {
+"cves": [],
+"date": "2026-12-27T09:37:43+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33656",
+"source": "SANS ISC",
+"title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)"
+},
+"Security Affairs|https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
+"cves": [],
+"date": "2026-12-27T14:51:56+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html",
+"source": "Security Affairs",
+"title": "Security Affairs newsletter Round 610 by Pierluigi Paganini – INTERNATIONAL EDITION"
+},
+"Security Affairs|https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html": {
+"cves": [],
+"date": "2026-12-27T16:17:04+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
+"source": "Security Affairs",
+"title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128"
+},
+"Security Affairs|https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html": {
+"cves": [],
+"date": "2026-12-27T17:24:59+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html",
+"source": "Security Affairs",
+"title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights"
+},
+"Security Affairs|https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html": {
+"cves": [],
+"date": "2026-12-27T19:12:45+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html",
+"source": "Security Affairs",
+"title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14"
+},
+"Security Affairs|https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html": {
+"cves": [],
+"date": "2026-12-27T21:57:18+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+"source": "Security Affairs",
+"title": "Vodafone UK Contacts 25,000 Customers After Cyberattack"
+},
+"Security Affairs|https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html": {
+"cves": [],
+"date": "2026-12-28T08:19:09+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+"source": "Security Affairs",
+"title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware"
+},
+"Security Affairs|https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html": {
+"cves": [],
+"date": "2026-12-28T09:51:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+"source": "Security Affairs",
+"title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions"
+},
+"Security Affairs|https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html": {
+"cves": [],
+"date": "2026-12-28T10:52:06+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html",
+"source": "Security Affairs",
+"title": "INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects"
+},
+"Security Affairs|https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html": {
+"cves": [],
+"date": "2026-12-28T15:07:53+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
+"source": "Security Affairs",
+"title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry"
+},
+"Security Affairs|https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html": {
+"cves": [],
+"date": "2026-12-28T19:18:30+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+"source": "Security Affairs",
+"title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find"
+},
+"SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
+"cves": [],
+"date": "2026-12-28T09:04:53+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+"source": "SecurityWeek",
+"title": "Blackboard Breach Triggers Global Learning Platform Outage"
+},
+"SecurityWeek|https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/": {
+"cves": [],
+"date": "2026-12-28T05:41:08+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+"source": "SecurityWeek",
+"title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
+},
+"SecurityWeek|https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/": {
+"cves": [],
+"date": "2026-12-24T12:34:14+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+"source": "SecurityWeek",
+"title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
+},
+"SecurityWeek|https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
+"cves": [],
+"date": "2026-12-28T07:50:08+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+"source": "SecurityWeek",
+"title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+},
+"SecurityWeek|https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
+"cves": [],
+"date": "2026-12-25T12:33:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+"source": "SecurityWeek",
+"title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+},
+"SecurityWeek|https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": {
+"cves": [],
+"date": "2026-12-28T12:15:22+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+"source": "SecurityWeek",
+"title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+},
+"SecurityWeek|https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
+"cves": [],
+"date": "2026-12-28T07:27:09+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+"source": "SecurityWeek",
+"title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+},
+"SecurityWeek|https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+"cves": [],
+"date": "2026-12-24T12:19:04+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+"source": "SecurityWeek",
+"title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+},
+"SecurityWeek|https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/": {
+"cves": [],
+"date": "2026-12-24T12:25:47+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+"source": "SecurityWeek",
+"title": "Three Movable Type Vulnerabilities Exploited in Attacks"
+},
+"SecurityWeek|https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/": {
+"cves": [],
+"date": "2026-12-28T09:57:23+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+"source": "SecurityWeek",
+"title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+},
+"Sekurak|https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/": {
+"cves": [],
+"date": "2026-12-28T08:15:17+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/",
+"source": "Sekurak",
+"title": "Chyba największy cyberatak na Kraków ever. “Większość elektronicznych usług magistratu pozostaje niedostępna”"
+},
+"Sekurak|https://sekurak.pl/cyberbezpieczenstwo-w-internecie-wedlug-raportu-banku-pekao/": {
+"cves": [],
+"date": "2026-12-24T20:34:26+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://sekurak.pl/cyberbezpieczenstwo-w-internecie-wedlug-raportu-banku-pekao/",
+"source": "Sekurak",
+"title": "Cyberbezpieczeństwo w internecie według raportu Banku Pekao"
+},
+"Sekurak|https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/": {
+"cves": [],
+"date": "2026-12-26T10:02:52+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/",
+"source": "Sekurak",
+"title": "Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji."
+},
+"Sekurak|https://sekurak.pl/pokazali-pelne-bezprzewodowe-przejecie-iphone-przez-airdrop/": {
+"cves": [],
+"date": "2026-12-26T09:22:42+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://sekurak.pl/pokazali-pelne-bezprzewodowe-przejecie-iphone-przez-airdrop/",
+"source": "Sekurak",
+"title": "Pokazali pełne, bezprzewodowe przejęcie iPhone (przez AirDrop)."
+},
+"Sekurak|https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/": {
+"cves": [],
+"date": "2026-12-23T20:08:35+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/",
+"source": "Sekurak",
+"title": "Pyszne.PL informuje o incydencie bezpieczeństwa / wycieku."
+},
+"Sekurak|https://sekurak.pl/sekurak-cyberbooster-wbijaj-na-zamkniete-spotkanie-o-artex-oraz-innych-autonomicznych-atakach-ai-spotkanie-dla-ciso-cio-zarzadzajacych/": {
+"cves": [],
+"date": "2026-12-28T15:49:11+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://sekurak.pl/sekurak-cyberbooster-wbijaj-na-zamkniete-spotkanie-o-artex-oraz-innych-autonomicznych-atakach-ai-spotkanie-dla-ciso-cio-zarzadzajacych/",
+"source": "Sekurak",
+"title": "Sekurak cyberbooster. Wbijaj na zamknięte spotkanie o ARTEX oraz innych autonomicznych atakach AI [spotkanie dla CISO/CIO/zarządzających]"
+},
+"Sekurak|https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/": {
+"cves": [],
+"date": "2026-12-23T20:37:57+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/",
+"source": "Sekurak",
+"title": "Tauron informuje klientów o incydencie / wycieku"
+},
+"Sekurak|https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/": {
+"cves": [],
+"date": "2026-12-24T13:25:24+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
+"source": "Sekurak",
+"title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV)."
+},
+"Sekurak|https://sekurak.pl/zhackowali-systemy-it-w-urzedzie-miasta-krakowa/": {
+"cves": [],
+"date": "2026-12-24T19:52:11+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://sekurak.pl/zhackowali-systemy-it-w-urzedzie-miasta-krakowa/",
+"source": "Sekurak",
+"title": "Zhackowali systemy IT w Urzędzie Miasta Krakowa."
+},
+"Sekurak|https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/": {
+"cves": [],
+"date": "2026-12-28T09:00:03+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/",
+"source": "Sekurak",
+"title": "Znaleziono backdoor w Anacronie w repozytorium Debiana"
+},
+"The Hacker News|https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+"cves": [],
+"date": "2026-12-23T12:16:48+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+"source": "The Hacker News",
+"title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability"
+},
+"The Hacker News|https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+"cves": [],
+"date": "2026-12-25T15:53:47+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+"source": "The Hacker News",
+"title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+},
+"The Hacker News|https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+"cves": [],
+"date": "2026-12-22T12:01:04+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+"source": "The Hacker News",
+"title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
+},
+"The Hacker News|https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+"cves": [],
+"date": "2026-12-23T19:36:16+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+"source": "The Hacker News",
+"title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+},
+"The Hacker News|https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+"cves": [
+"CVE-2026-145459"
+],
+"date": "2026-12-22T02:39:40+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"source": "The Hacker News",
+"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+},
+"The Hacker News|https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
+"cves": [],
+"date": "2026-12-25T18:28:52+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+"source": "The Hacker News",
+"title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
+},
+"The Hacker News|https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
+"cves": [],
+"date": "2026-12-23T15:29:06+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+"source": "The Hacker News",
+"title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware"
+},
+"The Hacker News|https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+"cves": [
+"CVE-2026-107101"
+],
+"date": "2026-12-24T09:24:16+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"source": "The Hacker News",
+"title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+},
+"The Hacker News|https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": {
+"cves": [],
+"date": "2026-12-28T04:16:20+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"source": "The Hacker News",
+"title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
+},
+"The Hacker News|https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
+"cves": [],
+"date": "2026-12-28T05:46:55+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+"source": "The Hacker News",
+"title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+},
+"The Hacker News|https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+"cves": [
+"CVE-2026-155101"
+],
+"date": "2026-12-23T16:09:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+"source": "The Hacker News",
+"title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
+},
+"The Hacker News|https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": {
+"cves": [],
+"date": "2026-12-28T16:04:50+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+"source": "The Hacker News",
+"title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo"
+},
+"The Hacker News|https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+"cves": [],
+"date": "2026-12-23T12:56:04+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+"source": "The Hacker News",
+"title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers"
+},
+"The Hacker News|https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": {
+"cves": [],
+"date": "2026-12-28T15:47:05+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+"source": "The Hacker News",
+"title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic"
+},
+"The Hacker News|https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+"cves": [],
+"date": "2026-12-25T05:46:28+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"source": "The Hacker News",
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
+},
+"The Hacker News|https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+"cves": [],
+"date": "2026-12-23T15:43:25+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+"source": "The Hacker News",
+"title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+"cves": [],
+"date": "2026-12-22T17:42:41+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+"source": "The Hacker News",
+"title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+"cves": [],
+"date": "2026-12-22T14:53:38+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+"source": "The Hacker News",
+"title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+"cves": [],
+"date": "2026-12-23T08:06:55+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+"source": "The Hacker News",
+"title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+"cves": [],
+"date": "2026-12-23T11:41:17+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+"source": "The Hacker News",
+"title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+"cves": [],
+"date": "2026-12-25T17:19:21+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+"source": "The Hacker News",
+"title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+"cves": [
+"CVE-2026-156441"
+],
+"date": "2026-12-24T05:48:28+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"source": "The Hacker News",
+"title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+"cves": [],
+"date": "2026-12-24T14:09:37+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+"source": "The Hacker News",
+"title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
+},
+"The Hacker News|https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
+"cves": [],
+"date": "2026-12-28T03:49:24+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+"source": "The Hacker News",
+"title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+},
+"The Hacker News|https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+"cves": [],
+"date": "2026-12-25T22:10:54+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+"source": "The Hacker News",
+"title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+},
+"The Hacker News|https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": {
+"cves": [],
+"date": "2026-12-28T04:34:56+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+"source": "The Hacker News",
+"title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+},
+"The Hacker News|https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
+"cves": [],
+"date": "2026-12-25T10:01:01+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+"source": "The Hacker News",
+"title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
+},
+"The Hacker News|https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+"cves": [],
+"date": "2026-12-25T06:09:38+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"source": "The Hacker News",
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+},
+"The Hacker News|https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
+"cves": [],
+"date": "2026-12-22T02:28:11+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+"source": "The Hacker News",
+"title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign"
+},
+"The Hacker News|https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+"cves": [],
+"date": "2026-12-24T06:32:03+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+"source": "The Hacker News",
+"title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
+},
+"The Hacker News|https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+"cves": [],
+"date": "2026-12-22T17:31:20+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+"source": "The Hacker News",
+"title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA"
+},
+"The Hacker News|https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+"cves": [],
+"date": "2026-12-23T16:50:51+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+"source": "The Hacker News",
+"title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords"
+},
+"The Hacker News|https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+"cves": [],
+"date": "2026-12-26T08:47:44+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+"source": "The Hacker News",
+"title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+},
+"The Hacker News|https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": {
+"cves": [],
+"date": "2026-12-28T16:09:24+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+"source": "The Hacker News",
+"title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation"
+},
+"The Hacker News|https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+"cves": [],
+"date": "2026-12-22T08:51:20+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+"source": "The Hacker News",
+"title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
+},
+"The Hacker News|https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+"cves": [],
+"date": "2026-12-24T16:02:30+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"source": "The Hacker News",
+"title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+},
+"The Hacker News|https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
+"cves": [],
+"date": "2026-12-28T16:27:40+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+"source": "The Hacker News",
+"title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget"
+},
+"The Hacker News|https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
+"cves": [],
+"date": "2026-12-28T17:00:39+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+"source": "The Hacker News",
+"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More"
+},
+"The Hacker News|https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+"cves": [],
+"date": "2026-12-23T12:09:21+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+"source": "The Hacker News",
+"title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+},
+"The Hacker News|https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
+"cves": [],
+"date": "2026-12-25T09:15:38+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+"source": "The Hacker News",
+"title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+},
+"The Hacker News|https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+"cves": [
+"CVE-2026-114015"
+],
+"date": "2026-12-25T06:53:34+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"source": "The Hacker News",
+"title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+},
+"The Hacker News|https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+"cves": [],
+"date": "2026-12-24T09:24:19+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+"source": "The Hacker News",
+"title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+},
+"The Hacker News|https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+"cves": [],
+"date": "2026-12-23T10:00:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+"source": "The Hacker News",
+"title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins"
+},
+"The Hacker News|https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+"cves": [],
+"date": "2026-12-24T14:06:20+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+"source": "The Hacker News",
+"title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+},
+"The Hacker News|https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+"cves": [],
+"date": "2026-12-22T12:00:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+"source": "The Hacker News",
+"title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
+},
+"The Hacker News|https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
+"cves": [],
+"date": "2026-12-22T07:33:08+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+"source": "The Hacker News",
+"title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies"
+},
+"The Hacker News|https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
+"cves": [
+"CVE-2026-160591"
+],
+"date": "2026-12-28T03:04:29+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+"source": "The Hacker News",
+"title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+},
+"The Hacker News|https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
+"cves": [],
+"date": "2026-12-26T06:46:11+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"source": "The Hacker News",
+"title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+},
+"The Hacker News|https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+"cves": [],
+"date": "2026-12-23T08:21:46+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+"source": "The Hacker News",
+"title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats"
+},
+"The Hacker News|https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+"cves": [],
+"date": "2026-12-23T11:43:04+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+"source": "The Hacker News",
+"title": "Why Helpdesk Verification Has to Work Both Ways"
+},
+"The Record|https://therecord.media/arizona-cyberattack-university-ai": {
+"cves": [],
+"date": "2026-12-28T19:15:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://therecord.media/arizona-cyberattack-university-ai",
+"source": "The Record",
+"title": "University of Arizona delays classes after cyberattack"
+},
+"The Record|https://therecord.media/coinbase-crypto-theft-cyberattack": {
+"cves": [],
+"date": "2026-12-28T16:45:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+"source": "The Record",
+"title": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+},
+"The Record|https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
+"cves": [],
+"date": "2026-12-28T18:59:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+"source": "The Record",
+"title": "Cyberattack disrupts access to hundreds of scientific journals"
+},
+"The Record|https://therecord.media/cyberattack-targets-hamburg-hacker-conference": {
+"cves": [],
+"date": "2026-12-28T17:15:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+"source": "The Record",
+"title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+},
+"The Record|https://therecord.media/france-cyberattack-ransomware-anubis": {
+"cves": [],
+"date": "2026-12-28T14:45:00+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+"source": "The Record",
+"title": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
+},
+"Zaufana Trzecia Strona|https://zaufanatrzeciastrona.pl/post/darmowy-straznik-bezpieczenstwa-infrastruktury-czeka/": {
+"cves": [],
+"date": "2026-12-21T06:39:30+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://zaufanatrzeciastrona.pl/post/darmowy-straznik-bezpieczenstwa-infrastruktury-czeka/",
+"source": "Zaufana Trzecia Strona",
+"title": "Darmowy strażnik bezpieczeństwa infrastruktury czeka!"
+},
+"Zaufana Trzecia Strona|https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-707-2026-12-19-bierzcie-i-czytajcie-kopia/": {
+"cves": [],
+"date": "2026-12-25T13:35:27+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-707-2026-12-19-bierzcie-i-czytajcie-kopia/",
+"source": "Zaufana Trzecia Strona",
+"title": "Weekendowa Lektura: odcinek 708 [2026-12-25]. Bierzcie i czytajcie"
+},
+"Zaufana Trzecia Strona|https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-707-2026-12-19-bierzcie-i-czytajcie/": {
+"cves": [],
+"date": "2026-12-19T20:34:14+00:00",
+"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"important": false,
+"link": "https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-707-2026-12-19-bierzcie-i-czytajcie/",
+"source": "Zaufana Trzecia Strona",
+"title": "Weekendowa Lektura: odcinek 707 [2026-12-19]. Bierzcie i czytajcie"
+}
+},
+"sources": {
+"BleepingComputer": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T19:59:35+00:00"
+},
+"CERT Polska": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T13:55:00+00:00"
+},
+"CISA KEV": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-23T00:00:00+00:00"
+},
+"Check Point Research": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T14:50:18+00:00"
+},
+"Help Net Security": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T06:30:17+00:00"
+},
+"Niebezpiecznik": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-23T09:20:53+00:00"
+},
+"SANS ISC": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-27T09:37:43+00:00"
+},
+"Security Affairs": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T19:18:30+00:00"
+},
+"SecurityWeek": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T12:15:22+00:00"
+},
+"Sekurak": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T15:49:11+00:00"
+},
+"The Hacker News": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T17:00:39+00:00"
+},
+"The Record": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-28T19:15:00+00:00"
+},
+"Zaufana Trzecia Strona": {
+"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"newest": "2026-12-25T13:35:27+00:00"
+}
+}
+}

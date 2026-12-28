@@ -1,0 +1,62 @@
+NEW (last 24 hours)
+Generated: 2026-12-28 20:22Z
+Page 1 of 1, 58 items total
+
+2026-12-28 19:59Z | BleepingComputer | HaloPSA urges self-hosted users to go offline amid zero-day attacks | - | https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+2026-12-28 19:18Z | Security Affairs | Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find | - | https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html
+2026-12-28 19:15Z | The Record | University of Arizona delays classes after cyberattack | - | https://therecord.media/arizona-cyberattack-university-ai
+2026-12-28 18:59Z | The Record | Cyberattack disrupts access to hundreds of scientific journals | - | https://therecord.media/cyberattack-disrupts-access-to-science-journals
+2026-12-28 17:15Z | The Record | Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees | - | https://therecord.media/cyberattack-targets-hamburg-hacker-conference
+2026-12-28 17:00Z | The Hacker News | ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More | - | https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
+2026-12-28 16:45Z | The Record | Coinbase confirms security incident after $84 million stolen on Christmas Day | - | https://therecord.media/coinbase-crypto-theft-cyberattack
+2026-12-28 16:27Z | The Hacker News | React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget | - | https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+2026-12-28 16:09Z | The Hacker News | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation | - | https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+2026-12-28 16:04Z | The Hacker News | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo | - | https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+2026-12-28 15:49Z | Sekurak | Sekurak cyberbooster. Wbijaj na zamknięte spotkanie o ARTEX oraz innych autonomicznych atakach AI [spotkanie dla CISO/CIO/zarządzających] | - | https://sekurak.pl/sekurak-cyberbooster-wbijaj-na-zamkniete-spotkanie-o-artex-oraz-innych-autonomicznych-atakach-ai-spotkanie-dla-ciso-cio-zarzadzajacych/
+2026-12-28 15:47Z | The Hacker News | Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic | - | https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+2026-12-28 15:45Z | BleepingComputer | Mistral AI discloses breach, asks users to rotate credentials | - | https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+2026-12-28 15:23Z | BleepingComputer | Anthropic removes Claude app system scanner after privacy backlash | - | https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+2026-12-28 15:07Z | Security Affairs | The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry | - | https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html
+2026-12-28 14:50Z | Check Point Research | 28th December– Threat Intelligence Report | - | https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/
+2026-12-28 14:45Z | The Record | French law firm whose clients include Telegram’s Durov confirms cyberattack | - | https://therecord.media/france-cyberattack-ransomware-anubis
+2026-12-28 14:39Z | BleepingComputer | Microsoft to disable Exchange Online basic auth by default in January | - | https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/
+2026-12-28 13:55Z | CERT Polska | Vulnerabilities in Invoice Ninja software | CVE-2026-153756 CVE-2026-153758 | https://cert.pl/en/posts/2026/12/CVE-2026-153756/
+2026-12-28 13:28Z | BleepingComputer | Microsoft Teams now lets admins block custom file extensions | - | https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/
+2026-12-28 12:23Z | BleepingComputer | Academic publishing giant Springer Nature hit by cyberattack | - | https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
+2026-12-28 12:15Z | SecurityWeek | Mistral AI Discloses Security Breach Affecting Vibe Users | - | https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
+2026-12-28 10:55Z | CERT Polska | Vulnerability in Wing FTP Server software | CVE-2026-149663 | https://cert.pl/en/posts/2026/12/CVE-2026-149663/
+2026-12-28 10:52Z | Security Affairs | INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects | - | https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html
+2026-12-28 09:57Z | SecurityWeek | UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack | - | https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
+2026-12-28 09:51Z | Security Affairs | Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions | - | https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html
+2026-12-28 09:04Z | SecurityWeek | Blackboard Breach Triggers Global Learning Platform Outage | - | https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/
+2026-12-28 09:00Z | Sekurak | Znaleziono backdoor w Anacronie w repozytorium Debiana | - | https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/
+2026-12-28 08:19Z | Security Affairs | EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware | - | https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html
+2026-12-28 08:15Z | Sekurak | Chyba największy cyberatak na Kraków ever. “Większość elektronicznych usług magistratu pozostaje niedostępna” | - | https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/
+2026-12-28 07:50Z | SecurityWeek | Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns | - | https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/
+2026-12-28 07:27Z | SecurityWeek | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks | - | https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/
+2026-12-28 06:30Z | Help Net Security | Free open-source scanner finds AWS roles that can make themselves admin | - | https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/
+2026-12-28 06:00Z | Help Net Security | Companies give AI agents human-level access, often without a key security control | - | https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/
+2026-12-28 05:46Z | The Hacker News | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups | - | https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+2026-12-28 05:41Z | SecurityWeek | Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 | - | https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
+2026-12-28 05:30Z | Help Net Security | CISOs on when to trust AI, which flaws need fixing first and where money should go | - | https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/
+2026-12-28 05:00Z | Help Net Security | The old data you delete today could be what AI needs tomorrow | - | https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/
+2026-12-28 04:34Z | The Hacker News | Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved | - | https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+2026-12-28 04:16Z | The Hacker News | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled | - | https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+2026-12-28 03:49Z | The Hacker News | Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public | - | https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+2026-12-28 03:04Z | The Hacker News | Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks | CVE-2026-160591 | https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+2026-12-27 21:57Z | Security Affairs | Vodafone UK Contacts 25,000 Customers After Cyberattack | - | https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html
+2026-12-27 19:12Z | Security Affairs | SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14 | - | https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html
+2026-12-27 17:24Z | Security Affairs | Russia Suspected of GPS Spoofing Against Thousands of British Flights | - | https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html
+2026-12-27 16:40Z | BleepingComputer | Vodafone data breach exposes banking details of some UK customers | - | https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+2026-12-27 16:17Z | Security Affairs | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128 | - | https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html
+2026-12-27 15:37Z | BleepingComputer | Rogers warns of data breach impacting internet and TV customers | - | https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+2026-12-27 14:51Z | Security Affairs | Security Affairs newsletter Round 610 by Pierluigi Paganini – INTERNATIONAL EDITION | - | https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html
+2026-12-27 09:37Z | SANS ISC | Wireshark 5.0.1 Released, (Sun, Dec 27th) | - | https://isc.sans.edu/diary/rss/33656
+2026-12-26 16:49Z | BleepingComputer | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack | - | https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+2026-12-26 15:32Z | BleepingComputer | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals | - | https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+2026-12-26 14:31Z | BleepingComputer | Kali Linux 2026.4 released with 5 new tools, GNOME 51 | - | https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+2026-12-26 10:02Z | Sekurak | Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji. | - | https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/
+2026-12-26 09:22Z | Sekurak | Pokazali pełne, bezprzewodowe przejęcie iPhone (przez AirDrop). | - | https://sekurak.pl/pokazali-pelne-bezprzewodowe-przejecie-iphone-przez-airdrop/
+2026-12-26 08:47Z | The Hacker News | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | - | https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+2026-12-26 06:46Z | The Hacker News | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data | - | https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+2026-12-25 22:10Z | The Hacker News | INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects | - | https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
