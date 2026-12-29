@@ -36,6 +36,33 @@
 "source": "BleepingComputer",
 "title": "Anthropic removes Claude app system scanner after privacy backlash"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+"cves": [],
+"date": "2026-12-28T21:37:41+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+"source": "BleepingComputer",
+"title": "Blackboard confirms security breach behind global LMS outage"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": {
+"cves": [],
+"date": "2026-12-29T09:16:32+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+"source": "BleepingComputer",
+"title": "CISA confirms SonicWall auth bypass now exploited in attacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+"cves": [],
+"date": "2026-12-29T08:14:58+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+"source": "BleepingComputer",
+"title": "Citrix discloses breach, urges customers to rotate credentials"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": {
 "cves": [],
 "date": "2026-12-26T15:32:34+00:00",
@@ -62,6 +89,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
 "source": "BleepingComputer",
 "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+"cves": [],
+"date": "2026-12-28T22:51:08+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+"source": "BleepingComputer",
+"title": "Japan suspends some online services after My Number Portal breach"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
 "cves": [],
@@ -467,17 +503,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (fix due 2026-12-19)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-123903": {
-"cves": [
-"CVE-2026-123903"
-],
-"date": "2026-12-15T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-"source": "CISA KEV",
-"title": "EXPLOITED: Broadcom VMware vCenter Server - Broadcom VMware vCenter Server Improper Authentication Vulnerability (fix due 2026-12-18)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-125615": {
 "cves": [
 "CVE-2026-125615"
@@ -522,16 +547,16 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability (fix due 2026-12-25)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-142119": {
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-139968": {
 "cves": [
-"CVE-2026-142119"
+"CVE-2026-139968"
 ],
-"date": "2026-12-15T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"date": "2026-12-28T00:00:00+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
 "important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
 "source": "CISA KEV",
-"title": "EXPLOITED: ONLYOFFICE Workspace - ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (fix due 2026-12-18)"
+"title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability (fix due 2026-12-31)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-142383": {
 "cves": [
@@ -665,6 +690,17 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability (fix due 2027-01-01)"
 },
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152654": {
+"cves": [
+"CVE-2026-152654"
+],
+"date": "2026-12-28T00:00:00+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+"source": "CISA KEV",
+"title": "EXPLOITED: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-31)"
+},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-154269": {
 "cves": [
 "CVE-2026-154269"
@@ -708,6 +744,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
 "source": "CISA KEV",
 "title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability (fix due 2026-12-21)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155261": {
+"cves": [
+"CVE-2026-155261"
+],
+"date": "2026-12-28T00:00:00+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+"source": "CISA KEV",
+"title": "EXPLOITED: Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (fix due 2026-12-31)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-156441": {
 "cves": [
@@ -893,6 +940,51 @@
 "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
 "source": "Help Net Security",
 "title": "The old data you delete today could be what AI needs tomorrow"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/": {
+"cves": [],
+"date": "2026-12-29T06:30:18+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+"source": "Help Net Security",
+"title": "AI is changing cybersecurity from the codebase to the factory floor"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/": {
+"cves": [],
+"date": "2026-12-29T05:30:17+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+"source": "Help Net Security",
+"title": "Automation overtakes humans in responding to high-impact security incidents"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/": {
+"cves": [],
+"date": "2026-12-29T06:00:41+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+"source": "Help Net Security",
+"title": "Product showcase: Straja checks suspicious messages and links for signs of fraud"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/": {
+"cves": [],
+"date": "2026-12-29T05:00:33+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+"source": "Help Net Security",
+"title": "Most public safety workers worry about colleagues snooping in sensitive records"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/": {
+"cves": [],
+"date": "2026-12-29T07:00:55+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+"source": "Help Net Security",
+"title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO"
 },
 "Niebezpiecznik|https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/": {
 "cves": [],
@@ -1110,6 +1202,15 @@
 "source": "Security Affairs",
 "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find"
 },
+"Security Affairs|https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html": {
+"cves": [],
+"date": "2026-12-29T08:09:52+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+"source": "Security Affairs",
+"title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1155,6 +1256,15 @@
 "source": "SecurityWeek",
 "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
 },
+"SecurityWeek|https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
+"cves": [],
+"date": "2026-12-29T08:22:46+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+"source": "SecurityWeek",
+"title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+},
 "SecurityWeek|https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": {
 "cves": [],
 "date": "2026-12-28T12:15:22+00:00",
@@ -1172,6 +1282,15 @@
 "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
 "source": "SecurityWeek",
 "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+},
+"SecurityWeek|https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/": {
+"cves": [],
+"date": "2026-12-29T08:42:00+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+"source": "SecurityWeek",
+"title": "PaperCut Rolls Out Patches for Exploited Zero-Days"
 },
 "SecurityWeek|https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
 "cves": [],
@@ -1366,6 +1485,15 @@
 "source": "The Hacker News",
 "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
 },
+"The Hacker News|https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
+"cves": [],
+"date": "2026-12-29T03:48:40+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+"source": "The Hacker News",
+"title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
+},
 "The Hacker News|https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": {
 "cves": [],
 "date": "2026-12-28T04:16:20+00:00",
@@ -1467,6 +1595,15 @@
 "source": "The Hacker News",
 "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created"
 },
+"The Hacker News|https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": {
+"cves": [],
+"date": "2026-12-29T03:17:05+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+"source": "The Hacker News",
+"title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens"
+},
 "The Hacker News|https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
 "cves": [],
 "date": "2026-12-23T11:41:17+00:00",
@@ -1484,6 +1621,17 @@
 "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
 "source": "The Hacker News",
 "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+},
+"The Hacker News|https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+"cves": [
+"CVE-2026-81735"
+],
+"date": "2026-12-29T07:50:25+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+"source": "The Hacker News",
+"title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
 },
 "The Hacker News|https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
 "cves": [
@@ -1504,6 +1652,15 @@
 "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
 "source": "The Hacker News",
 "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
+},
+"The Hacker News|https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+"cves": [],
+"date": "2026-12-29T04:18:04+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"source": "The Hacker News",
+"title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
 },
 "The Hacker News|https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
 "cves": [],
@@ -1532,6 +1689,15 @@
 "source": "The Hacker News",
 "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
 },
+"The Hacker News|https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": {
+"cves": [],
+"date": "2026-12-29T04:07:44+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+"source": "The Hacker News",
+"title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
+},
 "The Hacker News|https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
 "cves": [],
 "date": "2026-12-25T10:01:01+00:00",
@@ -1549,6 +1715,15 @@
 "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
 "source": "The Hacker News",
 "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+},
+"The Hacker News|https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": {
+"cves": [],
+"date": "2026-12-29T03:01:25+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+"source": "The Hacker News",
+"title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
 },
 "The Hacker News|https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
 "cves": [],
@@ -1613,6 +1788,15 @@
 "source": "The Hacker News",
 "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
 },
+"The Hacker News|https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": {
+"cves": [],
+"date": "2026-12-29T03:36:54+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+"source": "The Hacker News",
+"title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution"
+},
 "The Hacker News|https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
 "cves": [],
 "date": "2026-12-24T16:02:30+00:00",
@@ -1638,7 +1822,7 @@
 "important": true,
 "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "source": "The Hacker News",
-"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More"
+"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More"
 },
 "The Hacker News|https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
 "cves": [],
@@ -1734,6 +1918,15 @@
 "source": "The Hacker News",
 "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
 },
+"The Hacker News|https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": {
+"cves": [],
+"date": "2026-12-29T03:18:00+00:00",
+"first_seen": "2026-12-29T09:50:18.174380+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+"source": "The Hacker News",
+"title": "What Happens When Security Teams Give AI a Goal Instead of a Task"
+},
 "The Hacker News|https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
 "cves": [],
 "date": "2026-12-23T08:21:46+00:00",
@@ -1827,55 +2020,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-28T19:59:35+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-29T09:16:32+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-28T13:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-23T00:00:00+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-28T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-28T06:30:17+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-29T07:00:55+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-27T09:37:43+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-28T19:18:30+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-29T08:09:52+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-28T12:15:22+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-29T08:42:00+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-28T15:49:11+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
-"newest": "2026-12-28T17:00:39+00:00"
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"newest": "2026-12-29T07:50:25+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-28T19:15:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-28T20:22:40.357478+00:00",
+"last_ok": "2026-12-29T09:50:18.174380+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
