@@ -1,7 +1,14 @@
 NEW (last 24 hours)
-Generated: 2026-12-29 09:50Z
-Page 1 of 1, 74 items total
+Generated: 2026-12-29 11:35Z
+Page 1 of 1, 80 items total
 
+2026-12-29 11:22Z | SANS ISC | Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th) | - | https://isc.sans.edu/diary/rss/33658
+2026-12-29 10:56Z | BleepingComputer | Microsoft Defender fails to block malicious sites on iPhones | - | https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/
+2026-12-29 10:55Z | CERT Polska | Vulnerability in Public Knowledge Project products | CVE-2026-139821 | https://cert.pl/en/posts/2026/12/CVE-2026-139821/
+2026-12-29 10:50Z | SecurityWeek | Citrix Cloud Service Hacked via Known Apache Vulnerability | - | https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+2026-12-29 10:25Z | SecurityWeek | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure | - | https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+2026-12-29 10:17Z | Security Affairs | U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog | CVE-2026-139968 CVE-2026-152654 | https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+2026-12-29 09:54Z | Security Affairs | Vim Flaw Allows Command Execution When Opening Text Files | CVE-2026-160591 | https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html
 2026-12-29 09:16Z | BleepingComputer | CISA confirms SonicWall auth bypass now exploited in attacks | - | https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
 2026-12-29 08:42Z | SecurityWeek | PaperCut Rolls Out Patches for Exploited Zero-Days | - | https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
 2026-12-29 08:22Z | SecurityWeek | Industrial Automation Giant Phoenix Contact Hit by Cyberattack | - | https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
@@ -75,4 +82,3 @@ Page 1 of 1, 74 items total
 2026-12-26 16:49Z | BleepingComputer | Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack | - | https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
 2026-12-26 15:32Z | BleepingComputer | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals | - | https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
 2026-12-26 14:31Z | BleepingComputer | Kali Linux 2026.4 released with 5 new tools, GNOME 51 | - | https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
-2026-12-26 10:02Z | Sekurak | Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji. | - | https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/

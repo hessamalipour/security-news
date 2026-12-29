@@ -1,5 +1,14 @@
 {
 "items": {
+"BleepingComputer|https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
+"cves": [],
+"date": "2026-12-29T10:56:50+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+"source": "BleepingComputer",
+"title": "Microsoft Defender fails to block malicious sites on iPhones"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": {
 "cves": [],
 "date": "2026-12-28T13:28:56+00:00",
@@ -183,17 +192,6 @@
 "source": "CERT Polska",
 "title": "Vulnerabilities in DRIMO CMS software"
 },
-"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-127144/": {
-"cves": [
-"CVE-2026-127144"
-],
-"date": "2026-12-15T10:55:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://cert.pl/en/posts/2026/12/CVE-2026-127144/",
-"source": "CERT Polska",
-"title": "Vulnerability in djangorestframework-datatables software"
-},
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-132058/": {
 "cves": [
 "CVE-2026-132058"
@@ -217,6 +215,17 @@
 "link": "https://cert.pl/en/posts/2026/12/CVE-2026-133931/",
 "source": "CERT Polska",
 "title": "Vulnerabilities in ResourceSpace CMS software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-139821/": {
+"cves": [
+"CVE-2026-139821"
+],
+"date": "2026-12-29T10:55:00+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-139821/",
+"source": "CERT Polska",
+"title": "Vulnerability in Public Knowledge Project products"
 },
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-141174/": {
 "cves": [
@@ -1112,6 +1121,15 @@
 "source": "SANS ISC",
 "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)"
 },
+"SANS ISC|https://isc.sans.edu/diary/rss/33658": {
+"cves": [],
+"date": "2026-12-29T11:22:43+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33658",
+"source": "SANS ISC",
+"title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)"
+},
 "Security Affairs|https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
 "cves": [],
 "date": "2026-12-27T14:51:56+00:00",
@@ -1202,6 +1220,17 @@
 "source": "Security Affairs",
 "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find"
 },
+"Security Affairs|https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html": {
+"cves": [
+"CVE-2026-160591"
+],
+"date": "2026-12-29T09:54:14+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html",
+"source": "Security Affairs",
+"title": "Vim Flaw Allows Command Execution When Opening Text Files"
+},
 "Security Affairs|https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html": {
 "cves": [],
 "date": "2026-12-29T08:09:52+00:00",
@@ -1210,6 +1239,18 @@
 "link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
 "source": "Security Affairs",
 "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says"
+},
+"Security Affairs|https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+"cves": [
+"CVE-2026-139968",
+"CVE-2026-152654"
+],
+"date": "2026-12-29T10:17:24+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"source": "Security Affairs",
+"title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog"
 },
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
@@ -1238,6 +1279,15 @@
 "source": "SecurityWeek",
 "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
 },
+"SecurityWeek|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/": {
+"cves": [],
+"date": "2026-12-29T10:50:00+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": false,
+"link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+"source": "SecurityWeek",
+"title": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
+},
 "SecurityWeek|https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
 "cves": [],
 "date": "2026-12-28T07:50:08+00:00",
@@ -1246,6 +1296,15 @@
 "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
 "source": "SecurityWeek",
 "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+},
+"SecurityWeek|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/": {
+"cves": [],
+"date": "2026-12-29T10:25:43+00:00",
+"first_seen": "2026-12-29T11:35:35.284223+00:00",
+"important": true,
+"link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+"source": "SecurityWeek",
+"title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
 },
 "SecurityWeek|https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
 "cves": [],
@@ -2020,55 +2079,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
-"newest": "2026-12-29T09:16:32+00:00"
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"newest": "2026-12-29T10:56:50+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
-"newest": "2026-12-28T13:55:00+00:00"
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"newest": "2026-12-29T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-28T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-29T07:00:55+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
-"newest": "2026-12-27T09:37:43+00:00"
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"newest": "2026-12-29T11:22:43+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
-"newest": "2026-12-29T08:09:52+00:00"
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"newest": "2026-12-29T10:17:24+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
-"newest": "2026-12-29T08:42:00+00:00"
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"newest": "2026-12-29T10:50:00+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-28T15:49:11+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-29T07:50:25+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-28T19:15:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-29T09:50:18.174380+00:00",
+"last_ok": "2026-12-29T11:35:35.284223+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

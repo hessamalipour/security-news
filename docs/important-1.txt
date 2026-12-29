@@ -1,7 +1,8 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-29 09:50Z
-Page 1 of 1, 83 items total
+Generated: 2026-12-29 11:35Z
+Page 1 of 1, 84 items total
 
+2026-12-29 10:25Z | SecurityWeek | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure | - | https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
 2026-12-29 09:16Z | BleepingComputer | CISA confirms SonicWall auth bypass now exploited in attacks | - | https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
 2026-12-29 08:42Z | SecurityWeek | PaperCut Rolls Out Patches for Exploited Zero-Days | - | https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
 2026-12-29 07:50Z | The Hacker News | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages | CVE-2026-81735 | https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
@@ -15,8 +16,8 @@ Page 1 of 1, 83 items total
 2026-12-28 07:27Z | SecurityWeek | PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks | - | https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/
 2026-12-28 05:46Z | The Hacker News | Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups | - | https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
 2026-12-28 04:16Z | The Hacker News | Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled | - | https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
-2026-12-28 00:00Z | CISA KEV | EXPLOITED: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-31) | CVE-2026-152654 | https://nvd.nist.gov/vuln/detail/CVE-2026-152654
 2026-12-28 00:00Z | CISA KEV | EXPLOITED: Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability (fix due 2026-12-31) | CVE-2026-139968 | https://nvd.nist.gov/vuln/detail/CVE-2026-139968
+2026-12-28 00:00Z | CISA KEV | EXPLOITED: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-31) | CVE-2026-152654 | https://nvd.nist.gov/vuln/detail/CVE-2026-152654
 2026-12-28 00:00Z | CISA KEV | EXPLOITED: Rocket Software Rocket Terminal Emulator - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (fix due 2026-12-31) | CVE-2026-155261 | https://nvd.nist.gov/vuln/detail/CVE-2026-155261
 2026-12-26 10:02Z | Sekurak | Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji. | - | https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/
 2026-12-25 15:53Z | The Hacker News | Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version | - | https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
