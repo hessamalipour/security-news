@@ -45,6 +45,15 @@
 "source": "BleepingComputer",
 "title": "Anthropic removes Claude app system scanner after privacy backlash"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": {
+"cves": [],
+"date": "2026-12-29T14:43:10+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"source": "BleepingComputer",
+"title": "Hidden Claude Code data collector used on less than 10% of users"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
 "cves": [],
 "date": "2026-12-28T21:37:41+00:00",
@@ -80,6 +89,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "source": "BleepingComputer",
 "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": {
+"cves": [],
+"date": "2026-12-29T15:00:16+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"source": "BleepingComputer",
+"title": "Google confirms hackers stole Gemini 4 AI model code in breach"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
 "cves": [],
@@ -153,6 +171,15 @@
 "source": "BleepingComputer",
 "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+"cves": [],
+"date": "2026-12-29T12:28:42+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+"source": "BleepingComputer",
+"title": "Red Hat takes Ansible Galaxy offline following security breach"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
 "cves": [],
 "date": "2026-12-27T15:37:46+00:00",
@@ -180,6 +207,27 @@
 "source": "BleepingComputer",
 "title": "Vodafone data breach exposes banking details of some UK customers"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
+"cves": [],
+"date": "2026-12-29T16:32:43+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+"source": "BleepingComputer",
+"title": "Wyoming declares state of emergency after flood of cyberattacks"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-113586/": {
+"cves": [
+"CVE-2026-113586",
+"CVE-2026-113592"
+],
+"date": "2026-12-29T11:55:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-113586/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in REDCap software"
+},
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-123821/": {
 "cves": [
 "CVE-2026-123821",
@@ -202,6 +250,18 @@
 "link": "https://cert.pl/en/posts/2026/12/CVE-2026-132058/",
 "source": "CERT Polska",
 "title": "Vulnerability in Perfex CRM software"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-133670/": {
+"cves": [
+"CVE-2026-133670",
+"CVE-2026-136758"
+],
+"date": "2026-12-29T12:55:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-133670/",
+"source": "CERT Polska",
+"title": "Vulnerabilities in Windu CMS software"
 },
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-133931/": {
 "cves": [
@@ -253,18 +313,6 @@
 "source": "CERT Polska",
 "title": "Vulnerabilities in Sylius software"
 },
-"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-147450/": {
-"cves": [
-"CVE-2026-147450",
-"CVE-2026-147451"
-],
-"date": "2026-12-15T11:55:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://cert.pl/en/posts/2026/12/CVE-2026-147450/",
-"source": "CERT Polska",
-"title": "Vulnerabilities in LMS software"
-},
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-149663/": {
 "cves": [
 "CVE-2026-149663"
@@ -288,18 +336,6 @@
 "link": "https://cert.pl/en/posts/2026/12/CVE-2026-150101/",
 "source": "CERT Polska",
 "title": "Vulnerabilities in yii2-grid software"
-},
-"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-151669/": {
-"cves": [
-"CVE-2026-151669",
-"CVE-2026-151670"
-],
-"date": "2026-12-15T14:55:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://cert.pl/en/posts/2026/12/CVE-2026-151669/",
-"source": "CERT Polska",
-"title": "Vulnerabilities in Mailgoose software"
 },
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-153756/": {
 "cves": [
@@ -346,6 +382,17 @@
 "link": "https://cert.pl/en/posts/2026/12/csirt-bughunting/",
 "source": "CERT Polska",
 "title": "Finding vulnerabilities in CSIRT tools with kosa"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2020-15175": {
+"cves": [
+"CVE-2020-15175"
+],
+"date": "2026-12-29T00:00:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+"source": "CISA KEV",
+"title": "EXPLOITED: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (fix due 2027-01-01)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-0342": {
 "cves": [
@@ -666,6 +713,17 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
 },
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-149358": {
+"cves": [
+"CVE-2026-149358"
+],
+"date": "2026-12-29T00:00:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+"source": "CISA KEV",
+"title": "EXPLOITED: CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability (fix due 2027-01-01)"
+},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-151754": {
 "cves": [
 "CVE-2026-151754"
@@ -787,6 +845,17 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (fix due 2026-12-26)"
 },
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-161211": {
+"cves": [
+"CVE-2026-161211"
+],
+"date": "2026-12-29T00:00:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+"source": "CISA KEV",
+"title": "EXPLOITED: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability (fix due 2027-01-01)"
+},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-41225": {
 "cves": [
 "CVE-2026-41225"
@@ -797,6 +866,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
 "source": "CISA KEV",
 "title": "EXPLOITED: F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (fix due 2026-12-19)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-52728": {
+"cves": [
+"CVE-2026-52728"
+],
+"date": "2026-12-29T00:00:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+"source": "CISA KEV",
+"title": "EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-58072": {
 "cves": [
@@ -1130,6 +1210,15 @@
 "source": "SANS ISC",
 "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)"
 },
+"SANS ISC|https://isc.sans.edu/diary/rss/33660": {
+"cves": [],
+"date": "2026-12-29T15:39:31+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33660",
+"source": "SANS ISC",
+"title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)"
+},
 "Security Affairs|https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
 "cves": [],
 "date": "2026-12-27T14:51:56+00:00",
@@ -1252,6 +1341,15 @@
 "source": "Security Affairs",
 "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog"
 },
+"Security Affairs|https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html": {
+"cves": [],
+"date": "2026-12-29T18:32:59+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
+"source": "Security Affairs",
+"title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1279,6 +1377,15 @@
 "source": "SecurityWeek",
 "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
 },
+"SecurityWeek|https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/": {
+"cves": [],
+"date": "2026-12-29T13:02:30+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+"source": "SecurityWeek",
+"title": "CISO Conversations: James Blake, CISO of CISOs"
+},
 "SecurityWeek|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/": {
 "cves": [],
 "date": "2026-12-29T10:50:00+00:00",
@@ -1296,6 +1403,15 @@
 "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
 "source": "SecurityWeek",
 "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+},
+"SecurityWeek|https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/": {
+"cves": [],
+"date": "2026-12-29T17:58:28+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+"source": "SecurityWeek",
+"title": "Google Working to Identify Hacker Who Stole Gemini AI Code"
 },
 "SecurityWeek|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/": {
 "cves": [],
@@ -1351,6 +1467,15 @@
 "source": "SecurityWeek",
 "title": "PaperCut Rolls Out Patches for Exploited Zero-Days"
 },
+"SecurityWeek|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/": {
+"cves": [],
+"date": "2026-12-29T13:00:19+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+"source": "SecurityWeek",
+"title": "Red Hat Investigating Ansible Galaxy Hack"
+},
 "SecurityWeek|https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
 "cves": [],
 "date": "2026-12-24T12:19:04+00:00",
@@ -1378,6 +1503,15 @@
 "source": "SecurityWeek",
 "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
 },
+"Sekurak|https://sekurak.pl/aplikacja-claude-desktop-miala-zbierac-informacje-o-sprzecie-systemie-i-aktywnosci-niektorych-uzytkownikow/": {
+"cves": [],
+"date": "2026-12-29T16:06:14+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://sekurak.pl/aplikacja-claude-desktop-miala-zbierac-informacje-o-sprzecie-systemie-i-aktywnosci-niektorych-uzytkownikow/",
+"source": "Sekurak",
+"title": "Aplikacja Claude Desktop miała zbierać informacje o sprzęcie, systemie i aktywności niektórych użytkowników"
+},
 "Sekurak|https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/": {
 "cves": [],
 "date": "2026-12-28T08:15:17+00:00",
@@ -1404,6 +1538,15 @@
 "link": "https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/",
 "source": "Sekurak",
 "title": "Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji."
+},
+"Sekurak|https://sekurak.pl/niezydentyfikowani-atakujacy-wykradli-kod-modeli-ai-od-google-gemini-4-hydrogen-oraz-gemini-4-carbon/": {
+"cves": [],
+"date": "2026-12-29T18:43:26+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://sekurak.pl/niezydentyfikowani-atakujacy-wykradli-kod-modeli-ai-od-google-gemini-4-hydrogen-oraz-gemini-4-carbon/",
+"source": "Sekurak",
+"title": "Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon)."
 },
 "Sekurak|https://sekurak.pl/pokazali-pelne-bezprzewodowe-przejecie-iphone-przez-airdrop/": {
 "cves": [],
@@ -1477,6 +1620,15 @@
 "source": "The Hacker News",
 "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability"
 },
+"The Hacker News|https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": {
+"cves": [],
+"date": "2026-12-29T12:15:11+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+"source": "The Hacker News",
+"title": "A Defensive Framework to Mitigate Agentic Attacks"
+},
 "The Hacker News|https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
 "cves": [],
 "date": "2026-12-25T15:53:47+00:00",
@@ -1494,6 +1646,15 @@
 "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
 "source": "The Hacker News",
 "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
+},
+"The Hacker News|https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": {
+"cves": [],
+"date": "2026-12-29T16:11:45+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+"source": "The Hacker News",
+"title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
 },
 "The Hacker News|https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
 "cves": [],
@@ -1543,6 +1704,15 @@
 "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
 "source": "The Hacker News",
 "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+},
+"The Hacker News|https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
+"cves": [],
+"date": "2026-12-29T12:03:05+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+"source": "The Hacker News",
+"title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws"
 },
 "The Hacker News|https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
 "cves": [],
@@ -1608,6 +1778,15 @@
 "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
 "source": "The Hacker News",
 "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic"
+},
+"The Hacker News|https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
+"cves": [],
+"date": "2026-12-29T16:11:48+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"source": "The Hacker News",
+"title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
 },
 "The Hacker News|https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
 "cves": [],
@@ -1757,6 +1936,15 @@
 "source": "The Hacker News",
 "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
 },
+"The Hacker News|https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": {
+"cves": [],
+"date": "2026-12-29T12:31:15+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+"source": "The Hacker News",
+"title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+},
 "The Hacker News|https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
 "cves": [],
 "date": "2026-12-25T10:01:01+00:00",
@@ -1801,6 +1989,17 @@
 "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
 "source": "The Hacker News",
 "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
+},
+"The Hacker News|https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": {
+"cves": [
+"CVE-2026-157642"
+],
+"date": "2026-12-29T12:46:39+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+"source": "The Hacker News",
+"title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
 },
 "The Hacker News|https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
 "cves": [],
@@ -1864,6 +2063,15 @@
 "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
 "source": "The Hacker News",
 "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+},
+"The Hacker News|https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
+"cves": [],
+"date": "2026-12-29T16:07:53+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+"source": "The Hacker News",
+"title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough"
 },
 "The Hacker News|https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
 "cves": [],
@@ -2013,6 +2221,15 @@
 "source": "The Record",
 "title": "University of Arizona delays classes after cyberattack"
 },
+"The Record|https://therecord.media/citrix-cyberattack-breach-cloud": {
+"cves": [],
+"date": "2026-12-29T13:30:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+"source": "The Record",
+"title": "Citrix says breach exposed customers’ device management credentials"
+},
 "The Record|https://therecord.media/coinbase-crypto-theft-cyberattack": {
 "cves": [],
 "date": "2026-12-28T16:45:00+00:00",
@@ -2049,6 +2266,42 @@
 "source": "The Record",
 "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
 },
+"The Record|https://therecord.media/google-gemini-cyberattack-ai": {
+"cves": [],
+"date": "2026-12-29T15:45:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://therecord.media/google-gemini-cyberattack-ai",
+"source": "The Record",
+"title": "Testing environment for two AI models penetrated by attacker, Google says"
+},
+"The Record|https://therecord.media/russia-ukraine-cyber-arrest-fsb": {
+"cves": [],
+"date": "2026-12-29T13:00:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+"source": "The Record",
+"title": "Russia arrests cybersecurity executive suspected of spying for Ukraine"
+},
+"The Record|https://therecord.media/starlink-hack-vienna-students": {
+"cves": [],
+"date": "2026-12-29T16:45:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://therecord.media/starlink-hack-vienna-students",
+"source": "The Record",
+"title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
+},
+"The Record|https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach": {
+"cves": [],
+"date": "2026-12-29T13:27:00+00:00",
+"first_seen": "2026-12-29T19:07:49.561733+00:00",
+"important": false,
+"link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+"source": "The Record",
+"title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach"
+},
 "Zaufana Trzecia Strona|https://zaufanatrzeciastrona.pl/post/darmowy-straznik-bezpieczenstwa-infrastruktury-czeka/": {
 "cves": [],
 "date": "2026-12-21T06:39:30+00:00",
@@ -2079,55 +2332,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T10:56:50+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T16:32:43+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T10:55:00+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T12:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-28T00:00:00+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
 "newest": "2026-12-29T07:00:55+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T11:22:43+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T15:39:31+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T10:17:24+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T18:32:59+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T10:50:00+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T17:58:28+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-28T15:49:11+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T18:43:26+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-29T07:50:25+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T16:11:48+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
-"newest": "2026-12-28T19:15:00+00:00"
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"newest": "2026-12-29T16:45:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-29T11:35:35.284223+00:00",
+"last_ok": "2026-12-29T19:07:49.561733+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

@@ -1,13 +1,19 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-29 11:35Z
-Page 1 of 1, 84 items total
+Generated: 2026-12-29 19:07Z
+Page 1 of 1, 90 items total
 
+2026-12-29 13:00Z | SecurityWeek | Red Hat Investigating Ansible Galaxy Hack | - | https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+2026-12-29 12:31Z | The Hacker News | Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code | - | https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
 2026-12-29 10:25Z | SecurityWeek | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure | - | https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
 2026-12-29 09:16Z | BleepingComputer | CISA confirms SonicWall auth bypass now exploited in attacks | - | https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
 2026-12-29 08:42Z | SecurityWeek | PaperCut Rolls Out Patches for Exploited Zero-Days | - | https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
 2026-12-29 07:50Z | The Hacker News | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages | CVE-2026-81735 | https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
 2026-12-29 04:18Z | The Hacker News | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers | - | https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
 2026-12-29 03:36Z | The Hacker News | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution | - | https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-161211 | https://nvd.nist.gov/vuln/detail/CVE-2026-161211
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-52728 | https://nvd.nist.gov/vuln/detail/CVE-2026-52728
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (fix due 2027-01-01) | CVE-2020-15175 | https://nvd.nist.gov/vuln/detail/CVE-2020-15175
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability (fix due 2027-01-01) | CVE-2026-149358 | https://nvd.nist.gov/vuln/detail/CVE-2026-149358
 2026-12-28 19:59Z | BleepingComputer | HaloPSA urges self-hosted users to go offline amid zero-day attacks | - | https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
 2026-12-28 17:00Z | The Hacker News | ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More | - | https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
 2026-12-28 16:09Z | The Hacker News | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation | - | https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html

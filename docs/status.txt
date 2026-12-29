@@ -1,17 +1,17 @@
-Generated: 2026-12-29 11:35Z
+Generated: 2026-12-29 19:07Z
 Sources working: 13 of 13
 Files: new-1..1.txt, important-1..1.txt
 
-OK    | CISA KEV | last good read 2026-12-29 11:35Z | newest item 2026-12-28 00:00Z | catalog 2026.12.28
-OK    | The Hacker News | last good read 2026-12-29 11:35Z | newest item 2026-12-29 07:50Z | 
-OK    | BleepingComputer | last good read 2026-12-29 11:35Z | newest item 2026-12-29 10:56Z | 
-OK    | SecurityWeek | last good read 2026-12-29 11:35Z | newest item 2026-12-29 10:50Z | 
-OK    | The Record | last good read 2026-12-29 11:35Z | newest item 2026-12-28 19:15Z | 
-OK    | Security Affairs | last good read 2026-12-29 11:35Z | newest item 2026-12-29 10:17Z | 
-OK    | Help Net Security | last good read 2026-12-29 11:35Z | newest item 2026-12-29 07:00Z | 
-OK    | SANS ISC | last good read 2026-12-29 11:35Z | newest item 2026-12-29 11:22Z | 
-OK    | Check Point Research | last good read 2026-12-29 11:35Z | newest item 2026-12-28 14:50Z | 
-OK    | CERT Polska | last good read 2026-12-29 11:35Z | newest item 2026-12-29 10:55Z | 
-OK    | Sekurak | last good read 2026-12-29 11:35Z | newest item 2026-12-28 15:49Z | 
-OK    | Zaufana Trzecia Strona | last good read 2026-12-29 11:35Z | newest item 2026-12-25 13:35Z | 
-OK    | Niebezpiecznik | last good read 2026-12-29 11:35Z | newest item 2026-12-23 09:20Z | 
+OK    | CISA KEV | last good read 2026-12-29 19:07Z | newest item 2026-12-29 00:00Z | catalog 2026.12.29
+OK    | The Hacker News | last good read 2026-12-29 19:07Z | newest item 2026-12-29 16:11Z | 
+OK    | BleepingComputer | last good read 2026-12-29 19:07Z | newest item 2026-12-29 16:32Z | 
+OK    | SecurityWeek | last good read 2026-12-29 19:07Z | newest item 2026-12-29 17:58Z | 
+OK    | The Record | last good read 2026-12-29 19:07Z | newest item 2026-12-29 16:45Z | 
+OK    | Security Affairs | last good read 2026-12-29 19:07Z | newest item 2026-12-29 18:32Z | 
+OK    | Help Net Security | last good read 2026-12-29 19:07Z | newest item 2026-12-29 07:00Z | 
+OK    | SANS ISC | last good read 2026-12-29 19:07Z | newest item 2026-12-29 15:39Z | 
+OK    | Check Point Research | last good read 2026-12-29 19:07Z | newest item 2026-12-28 14:50Z | 
+OK    | CERT Polska | last good read 2026-12-29 19:07Z | newest item 2026-12-29 12:55Z | 
+OK    | Sekurak | last good read 2026-12-29 19:07Z | newest item 2026-12-29 18:43Z | 
+OK    | Zaufana Trzecia Strona | last good read 2026-12-29 19:07Z | newest item 2026-12-25 13:35Z | 
+OK    | Niebezpiecznik | last good read 2026-12-29 19:07Z | newest item 2026-12-23 09:20Z | 
