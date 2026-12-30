@@ -1,7 +1,14 @@
 NEW (last 24 hours)
-Generated: 2026-12-30 00:57Z
-Page 1 of 1, 57 items total
+Generated: 2026-12-30 07:50Z
+Page 1 of 1, 64 items total
 
+2026-12-30 07:23Z | SecurityWeek | ezTaxReturn Data Breach Impacts 2.6 Million People | - | https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/
+2026-12-30 06:30Z | Help Net Security | Companies gave AI agents power they’re struggling to take back | - | https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/
+2026-12-30 06:00Z | Help Net Security | Phishers favor free services provided by Google and Cloudflare | - | https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/
+2026-12-30 05:30Z | Help Net Security | Hottest cybersecurity open-source tools of the month: December 2026 | - | https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/
+2026-12-30 05:18Z | The Hacker News | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach | CVE-2020-15175 | https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
+2026-12-30 05:00Z | Help Net Security | Security teams rate human threat hunters above LLMs for catching new attacks | - | https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/
+2026-12-30 02:38Z | The Hacker News | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials | - | https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
 2026-12-29 21:19Z | The Record | Wyoming latest state to declare state of emergency after series of cyber intrusions | - | https://therecord.media/wyoming-state-government-cyberattacks
 2026-12-29 21:11Z | Security Affairs | Hackers Breach Google Testing Environment and Steal Gemini Code | - | https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html
 2026-12-29 20:36Z | BleepingComputer | PaperCut patches seven flaws exploited in zero-day attacks | - | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/

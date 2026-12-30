@@ -853,6 +853,42 @@
 "source": "Help Net Security",
 "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO"
 },
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/": {
+"cves": [],
+"date": "2026-12-30T06:30:40+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+"source": "Help Net Security",
+"title": "Companies gave AI agents power they’re struggling to take back"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/": {
+"cves": [],
+"date": "2026-12-30T05:30:31+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+"source": "Help Net Security",
+"title": "Hottest cybersecurity open-source tools of the month: December 2026"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/": {
+"cves": [],
+"date": "2026-12-30T05:00:04+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+"source": "Help Net Security",
+"title": "Security teams rate human threat hunters above LLMs for catching new attacks"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/": {
+"cves": [],
+"date": "2026-12-30T06:00:33+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+"source": "Help Net Security",
+"title": "Phishers favor free services provided by Google and Cloudflare"
+},
 "Niebezpiecznik|https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/": {
 "cves": [],
 "date": "2026-12-22T13:09:44+00:00",
@@ -1191,6 +1227,15 @@
 "source": "SecurityWeek",
 "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
 },
+"SecurityWeek|https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": {
+"cves": [],
+"date": "2026-12-30T07:23:20+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+"source": "SecurityWeek",
+"title": "ezTaxReturn Data Breach Impacts 2.6 Million People"
+},
 "SecurityWeek|https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/": {
 "cves": [],
 "date": "2026-12-29T17:58:28+00:00",
@@ -1452,6 +1497,15 @@
 "source": "The Hacker News",
 "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
 },
+"The Hacker News|https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": {
+"cves": [],
+"date": "2026-12-30T02:38:42+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+"source": "The Hacker News",
+"title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
+},
 "The Hacker News|https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
 "cves": [
 "CVE-2026-145459"
@@ -1491,6 +1545,17 @@
 "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
 "source": "The Hacker News",
 "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+},
+"The Hacker News|https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+"cves": [
+"CVE-2020-15175"
+],
+"date": "2026-12-30T05:18:45+00:00",
+"first_seen": "2026-12-30T07:50:31.360904+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"source": "The Hacker News",
+"title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
 },
 "The Hacker News|https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
 "cves": [],
@@ -2137,55 +2202,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T20:36:45+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T12:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
-"newest": "2026-12-29T07:00:55+00:00"
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"newest": "2026-12-30T06:30:40+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T15:39:31+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T21:11:23+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
-"newest": "2026-12-29T17:58:28+00:00"
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"newest": "2026-12-30T07:23:20+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T18:43:26+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
-"newest": "2026-12-29T16:11:48+00:00"
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"newest": "2026-12-30T05:18:45+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-29T21:19:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"last_ok": "2026-12-30T07:50:31.360904+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

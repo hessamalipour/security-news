@@ -1,7 +1,8 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-30 00:57Z
-Page 1 of 1, 70 items total
+Generated: 2026-12-30 07:50Z
+Page 1 of 1, 71 items total
 
+2026-12-30 05:18Z | The Hacker News | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach | CVE-2020-15175 | https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
 2026-12-29 20:36Z | BleepingComputer | PaperCut patches seven flaws exploited in zero-day attacks | - | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 2026-12-29 19:17Z | BleepingComputer | Hackers exploit critical RCE flaw in ByteDance AI agent | CVE-2026-81735 | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
 2026-12-29 13:00Z | SecurityWeek | Red Hat Investigating Ansible Galaxy Hack | - | https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
