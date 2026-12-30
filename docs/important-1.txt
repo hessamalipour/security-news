@@ -1,7 +1,9 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-29 19:07Z
-Page 1 of 1, 90 items total
+Generated: 2026-12-30 00:57Z
+Page 1 of 1, 70 items total
 
+2026-12-29 20:36Z | BleepingComputer | PaperCut patches seven flaws exploited in zero-day attacks | - | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+2026-12-29 19:17Z | BleepingComputer | Hackers exploit critical RCE flaw in ByteDance AI agent | CVE-2026-81735 | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
 2026-12-29 13:00Z | SecurityWeek | Red Hat Investigating Ansible Galaxy Hack | - | https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
 2026-12-29 12:31Z | The Hacker News | Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code | - | https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
 2026-12-29 10:25Z | SecurityWeek | HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure | - | https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
@@ -10,10 +12,10 @@ Page 1 of 1, 90 items total
 2026-12-29 07:50Z | The Hacker News | Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages | CVE-2026-81735 | https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
 2026-12-29 04:18Z | The Hacker News | Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers | - | https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
 2026-12-29 03:36Z | The Hacker News | PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution | - | https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
-2026-12-29 00:00Z | CISA KEV | EXPLOITED: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-161211 | https://nvd.nist.gov/vuln/detail/CVE-2026-161211
-2026-12-29 00:00Z | CISA KEV | EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-52728 | https://nvd.nist.gov/vuln/detail/CVE-2026-52728
 2026-12-29 00:00Z | CISA KEV | EXPLOITED: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (fix due 2027-01-01) | CVE-2020-15175 | https://nvd.nist.gov/vuln/detail/CVE-2020-15175
 2026-12-29 00:00Z | CISA KEV | EXPLOITED: CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability (fix due 2027-01-01) | CVE-2026-149358 | https://nvd.nist.gov/vuln/detail/CVE-2026-149358
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-161211 | https://nvd.nist.gov/vuln/detail/CVE-2026-161211
+2026-12-29 00:00Z | CISA KEV | EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01) | CVE-2026-52728 | https://nvd.nist.gov/vuln/detail/CVE-2026-52728
 2026-12-28 19:59Z | BleepingComputer | HaloPSA urges self-hosted users to go offline amid zero-day attacks | - | https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
 2026-12-28 17:00Z | The Hacker News | ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More | - | https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
 2026-12-28 16:09Z | The Hacker News | Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation | - | https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
@@ -70,25 +72,3 @@ Page 1 of 1, 90 items total
 2026-12-17 00:00Z | CISA KEV | EXPLOITED: Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability (fix due 2026-12-20) | CVE-2026-151754 | https://nvd.nist.gov/vuln/detail/CVE-2026-151754
 2026-12-17 00:00Z | CISA KEV | EXPLOITED: Drupal Core - Drupal Core Missing Authorization Vulnerability (fix due 2026-12-20) | CVE-2026-154269 | https://nvd.nist.gov/vuln/detail/CVE-2026-154269
 2026-12-16 15:07Z | Check Point Research | One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS | CVE-2026-142748 | https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability (fix due 2026-12-19) | CVE-2022-0342 | https://nvd.nist.gov/vuln/detail/CVE-2022-0342
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19) | CVE-2022-26771 | https://nvd.nist.gov/vuln/detail/CVE-2022-26771
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19) | CVE-2022-32793 | https://nvd.nist.gov/vuln/detail/CVE-2022-32793
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability (fix due 2026-12-19) | CVE-2023-45648 | https://nvd.nist.gov/vuln/detail/CVE-2023-45648
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Open Redirect Vulnerability (fix due 2026-12-30) | CVE-2024-25608 | https://nvd.nist.gov/vuln/detail/CVE-2024-25608
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability (fix due 2026-12-30) | CVE-2024-3157 | https://nvd.nist.gov/vuln/detail/CVE-2024-3157
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability (fix due 2026-12-19) | CVE-2024-37152 | https://nvd.nist.gov/vuln/detail/CVE-2024-37152
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (fix due 2026-12-19) | CVE-2024-38474 | https://nvd.nist.gov/vuln/detail/CVE-2024-38474
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability (fix due 2026-12-19) | CVE-2025-29927 | https://nvd.nist.gov/vuln/detail/CVE-2025-29927
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Grafana Grafana - Grafana Cross-Site Scripting and Open Redirect Vulnerability (fix due 2026-12-30) | CVE-2025-4123 | https://nvd.nist.gov/vuln/detail/CVE-2025-4123
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19) | CVE-2025-4388 | https://nvd.nist.gov/vuln/detail/CVE-2025-4388
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19) | CVE-2025-4576 | https://nvd.nist.gov/vuln/detail/CVE-2025-4576
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: ADOdb ADOdb - ADOdb SQL Injection Vulnerability (fix due 2026-12-19) | CVE-2025-46337 | https://nvd.nist.gov/vuln/detail/CVE-2025-46337
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability (fix due 2026-12-30) | CVE-2025-54249 | https://nvd.nist.gov/vuln/detail/CVE-2025-54249
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (fix due 2026-12-19) | CVE-2026-120017 | https://nvd.nist.gov/vuln/detail/CVE-2026-120017
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (fix due 2026-12-19) | CVE-2026-131524 | https://nvd.nist.gov/vuln/detail/CVE-2026-131524
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability (fix due 2026-12-19) | CVE-2026-142383 | https://nvd.nist.gov/vuln/detail/CVE-2026-142383
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability (fix due 2026-12-19) | CVE-2026-145705 | https://nvd.nist.gov/vuln/detail/CVE-2026-145705
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (fix due 2026-12-19) | CVE-2026-41225 | https://nvd.nist.gov/vuln/detail/CVE-2026-41225
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability (fix due 2026-12-19) | CVE-2026-58072 | https://nvd.nist.gov/vuln/detail/CVE-2026-58072
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-19) | CVE-2026-58073 | https://nvd.nist.gov/vuln/detail/CVE-2026-58073
-2026-12-16 00:00Z | CISA KEV | EXPLOITED: Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (fix due 2026-12-19) | CVE-2026-86934 | https://nvd.nist.gov/vuln/detail/CVE-2026-86934

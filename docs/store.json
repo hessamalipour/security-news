@@ -108,6 +108,17 @@
 "source": "BleepingComputer",
 "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": {
+"cves": [
+"CVE-2026-81735"
+],
+"date": "2026-12-29T19:17:32+00:00",
+"first_seen": "2026-12-30T00:57:59.854403+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+"source": "BleepingComputer",
+"title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
 "cves": [],
 "date": "2026-12-28T19:59:35+00:00",
@@ -170,6 +181,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
 "source": "BleepingComputer",
 "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+"cves": [],
+"date": "2026-12-29T20:36:45+00:00",
+"first_seen": "2026-12-30T00:57:59.854403+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"source": "BleepingComputer",
+"title": "PaperCut patches seven flaws exploited in zero-day attacks"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
 "cves": [],
@@ -394,171 +414,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (fix due 2027-01-01)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-0342": {
-"cves": [
-"CVE-2022-0342"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-"source": "CISA KEV",
-"title": "EXPLOITED: Zyxel Multiple Firewalls - Zyxel Multiple Firewalls Improper Authentication Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-26771": {
-"cves": [
-"CVE-2022-26771"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-"source": "CISA KEV",
-"title": "EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2022-32793": {
-"cves": [
-"CVE-2022-32793"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-"source": "CISA KEV",
-"title": "EXPLOITED: Apple Multiple Products - Apple Multiple Products Out-of-Bounds Write Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2023-45648": {
-"cves": [
-"CVE-2023-45648"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-"source": "CISA KEV",
-"title": "EXPLOITED: Apache Tomcat - Apache Tomcat Improper Input Validation Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-25608": {
-"cves": [
-"CVE-2024-25608"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-"source": "CISA KEV",
-"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Open Redirect Vulnerability (fix due 2026-12-30)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-3157": {
-"cves": [
-"CVE-2024-3157"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-"source": "CISA KEV",
-"title": "EXPLOITED: Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability (fix due 2026-12-30)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-37152": {
-"cves": [
-"CVE-2024-37152"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-"source": "CISA KEV",
-"title": "EXPLOITED: Argo Project Argo CD - Argo Project Argo CD Improper Authentication Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2024-38474": {
-"cves": [
-"CVE-2024-38474"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-"source": "CISA KEV",
-"title": "EXPLOITED: Apache HTTP Server - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-29927": {
-"cves": [
-"CVE-2025-29927"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-"source": "CISA KEV",
-"title": "EXPLOITED: Vercel Next.js - Vercel Next.js Improper Authorization Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4123": {
-"cves": [
-"CVE-2025-4123"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-"source": "CISA KEV",
-"title": "EXPLOITED: Grafana Grafana - Grafana Cross-Site Scripting and Open Redirect Vulnerability (fix due 2026-12-30)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4388": {
-"cves": [
-"CVE-2025-4388"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-"source": "CISA KEV",
-"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-4576": {
-"cves": [
-"CVE-2025-4576"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-"source": "CISA KEV",
-"title": "EXPLOITED: Liferay Portal and DXP - Liferay Portal and DXP Cross-Site Scripting Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-46337": {
-"cves": [
-"CVE-2025-46337"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-"source": "CISA KEV",
-"title": "EXPLOITED: ADOdb ADOdb - ADOdb SQL Injection Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2025-54249": {
-"cves": [
-"CVE-2025-54249"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-"source": "CISA KEV",
-"title": "EXPLOITED: Adobe Experience Manager - Adobe Experience Manager Server-Side Request Forgery Vulnerability (fix due 2026-12-30)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-120017": {
-"cves": [
-"CVE-2026-120017"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-"source": "CISA KEV",
-"title": "EXPLOITED: SAP NetWeaver AS ABAP and ABAP Platform - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (fix due 2026-12-19)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-125615": {
 "cves": [
 "CVE-2026-125615"
@@ -569,17 +424,6 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
 "source": "CISA KEV",
 "title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability (fix due 2026-12-26)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-131524": {
-"cves": [
-"CVE-2026-131524"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-"source": "CISA KEV",
-"title": "EXPLOITED: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (fix due 2026-12-19)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-133146": {
 "cves": [
@@ -614,17 +458,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability (fix due 2026-12-31)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-142383": {
-"cves": [
-"CVE-2026-142383"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-"source": "CISA KEV",
-"title": "EXPLOITED: Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability (fix due 2026-12-19)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-144980": {
 "cves": [
 "CVE-2026-144980"
@@ -646,17 +479,6 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
 "source": "CISA KEV",
 "title": "EXPLOITED: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability (fix due 2026-12-25)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-145705": {
-"cves": [
-"CVE-2026-145705"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-"source": "CISA KEV",
-"title": "EXPLOITED: Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability (fix due 2026-12-19)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146857": {
 "cves": [
@@ -856,17 +678,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability (fix due 2027-01-01)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-41225": {
-"cves": [
-"CVE-2026-41225"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-"source": "CISA KEV",
-"title": "EXPLOITED: F5 BIG-IP - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (fix due 2026-12-19)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-52728": {
 "cves": [
 "CVE-2026-52728"
@@ -877,39 +688,6 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
 "source": "CISA KEV",
 "title": "EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-58072": {
-"cves": [
-"CVE-2026-58072"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-"source": "CISA KEV",
-"title": "EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-58073": {
-"cves": [
-"CVE-2026-58073"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-"source": "CISA KEV",
-"title": "EXPLOITED: Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-19)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-86934": {
-"cves": [
-"CVE-2026-86934"
-],
-"date": "2026-12-16T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-"source": "CISA KEV",
-"title": "EXPLOITED: Claris FileMaker Server - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (fix due 2026-12-19)"
 },
 "Check Point Research|https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/": {
 "cves": [],
@@ -1349,6 +1127,15 @@
 "link": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
 "source": "Security Affairs",
 "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access"
+},
+"Security Affairs|https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html": {
+"cves": [],
+"date": "2026-12-29T21:11:23+00:00",
+"first_seen": "2026-12-30T00:57:59.854403+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+"source": "Security Affairs",
+"title": "Hackers Breach Google Testing Environment and Steal Gemini Code"
 },
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
@@ -2275,6 +2062,15 @@
 "source": "The Record",
 "title": "Testing environment for two AI models penetrated by attacker, Google says"
 },
+"The Record|https://therecord.media/playstation-privacy-policy-ai": {
+"cves": [],
+"date": "2026-12-29T19:45:00+00:00",
+"first_seen": "2026-12-30T00:57:59.854403+00:00",
+"important": false,
+"link": "https://therecord.media/playstation-privacy-policy-ai",
+"source": "The Record",
+"title": "Sony notifies players their data may be used for AI training, months after changing privacy policy"
+},
 "The Record|https://therecord.media/russia-ukraine-cyber-arrest-fsb": {
 "cves": [],
 "date": "2026-12-29T13:00:00+00:00",
@@ -2292,6 +2088,15 @@
 "link": "https://therecord.media/starlink-hack-vienna-students",
 "source": "The Record",
 "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
+},
+"The Record|https://therecord.media/wyoming-state-government-cyberattacks": {
+"cves": [],
+"date": "2026-12-29T21:19:00+00:00",
+"first_seen": "2026-12-30T00:57:59.854403+00:00",
+"important": false,
+"link": "https://therecord.media/wyoming-state-government-cyberattacks",
+"source": "The Record",
+"title": "Wyoming latest state to declare state of emergency after series of cyber intrusions"
 },
 "The Record|https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach": {
 "cves": [],
@@ -2332,55 +2137,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
-"newest": "2026-12-29T16:32:43+00:00"
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"newest": "2026-12-29T20:36:45+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T12:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T07:00:55+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T15:39:31+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
-"newest": "2026-12-29T18:32:59+00:00"
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"newest": "2026-12-29T21:11:23+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T17:58:28+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T18:43:26+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-29T16:11:48+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
-"newest": "2026-12-29T16:45:00+00:00"
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
+"newest": "2026-12-29T21:19:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-29T19:07:49.561733+00:00",
+"last_ok": "2026-12-30T00:57:59.854403+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
