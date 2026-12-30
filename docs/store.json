@@ -236,6 +236,15 @@
 "source": "BleepingComputer",
 "title": "PaperCut patches seven flaws exploited in zero-day attacks"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/": {
+"cves": [],
+"date": "2026-12-30T16:31:42+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+"source": "BleepingComputer",
+"title": "Princess Cruises phishing emails use real customer booking data"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
 "cves": [],
 "date": "2026-12-29T12:28:42+00:00",
@@ -470,6 +479,28 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (fix due 2027-01-01)"
 },
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-107101": {
+"cves": [
+"CVE-2026-107101"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+"source": "CISA KEV",
+"title": "EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability (fix due 2027-01-02)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-107105": {
+"cves": [
+"CVE-2026-107105"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+"source": "CISA KEV",
+"title": "EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2027-01-02)"
+},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-125615": {
 "cves": [
 "CVE-2026-125615"
@@ -491,6 +522,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
 "source": "CISA KEV",
 "title": "EXPLOITED: Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (fix due 2026-12-20)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-13403": {
+"cves": [
+"CVE-2026-13403"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+"source": "CISA KEV",
+"title": "EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability (fix due 2027-01-02)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-138442": {
 "cves": [
@@ -601,6 +643,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
 "source": "CISA KEV",
 "title": "EXPLOITED: CAREL boss Supervisors - CAREL boss Supervisors Use of Weak Credentials Vulnerability (fix due 2027-01-01)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-149566": {
+"cves": [
+"CVE-2026-149566"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+"source": "CISA KEV",
+"title": "EXPLOITED: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability (fix due 2027-01-02)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-151754": {
 "cves": [
@@ -723,6 +776,39 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (fix due 2026-12-26)"
 },
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-160616": {
+"cves": [
+"CVE-2026-160616"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+"source": "CISA KEV",
+"title": "EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (fix due 2027-01-13)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-160618": {
+"cves": [
+"CVE-2026-160618"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+"source": "CISA KEV",
+"title": "EXPLOITED: PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability (fix due 2027-01-13)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-160619": {
+"cves": [
+"CVE-2026-160619"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+"source": "CISA KEV",
+"title": "EXPLOITED: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability (fix due 2027-01-02)"
+},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-161211": {
 "cves": [
 "CVE-2026-161211"
@@ -744,6 +830,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
 "source": "CISA KEV",
 "title": "EXPLOITED: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (fix due 2027-01-01)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-94182": {
+"cves": [
+"CVE-2026-94182"
+],
+"date": "2026-12-30T00:00:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+"source": "CISA KEV",
+"title": "EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability (fix due 2027-01-02)"
 },
 "Check Point Research|https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/": {
 "cves": [],
@@ -933,6 +1030,15 @@
 "link": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
 "source": "Help Net Security",
 "title": "Phishers favor free services provided by Google and Cloudflare"
+},
+"Niebezpiecznik|https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/": {
+"cves": [],
+"date": "2026-12-30T20:29:22+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/",
+"source": "Niebezpiecznik",
+"title": "&#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów!"
 },
 "Niebezpiecznik|https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/": {
 "cves": [],
@@ -1263,6 +1369,15 @@
 "source": "Security Affairs",
 "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records"
 },
+"Security Affairs|https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html": {
+"cves": [],
+"date": "2026-12-30T18:51:32+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+"source": "Security Affairs",
+"title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1289,6 +1404,15 @@
 "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
 "source": "SecurityWeek",
 "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
+},
+"SecurityWeek|https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/": {
+"cves": [],
+"date": "2026-12-30T17:34:33+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+"source": "SecurityWeek",
+"title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities"
 },
 "SecurityWeek|https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/": {
 "cves": [],
@@ -2338,6 +2462,15 @@
 "source": "The Record",
 "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy"
 },
+"The Record|https://therecord.media/rhode-island-cancels-court-dates-after-incident": {
+"cves": [],
+"date": "2026-12-30T19:55:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+"source": "The Record",
+"title": "Rhode Island cancels New Year court dates after cyberattack"
+},
 "The Record|https://therecord.media/russia-ukraine-cyber-arrest-fsb": {
 "cves": [],
 "date": "2026-12-29T13:00:00+00:00",
@@ -2347,6 +2480,15 @@
 "source": "The Record",
 "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine"
 },
+"The Record|https://therecord.media/singapore-cyberattacks-hiv-ai": {
+"cves": [],
+"date": "2026-12-30T18:30:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+"source": "The Record",
+"title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand"
+},
 "The Record|https://therecord.media/slovakia-cyberattack-government-office": {
 "cves": [],
 "date": "2026-12-30T13:15:00+00:00",
@@ -2355,6 +2497,15 @@
 "link": "https://therecord.media/slovakia-cyberattack-government-office",
 "source": "The Record",
 "title": "Slovakia confirms cyberattack on government systems"
+},
+"The Record|https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement": {
+"cves": [],
+"date": "2026-12-30T20:52:00+00:00",
+"first_seen": "2026-12-30T22:00:30.035087+00:00",
+"important": false,
+"link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+"source": "The Record",
+"title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms"
 },
 "The Record|https://therecord.media/starlink-hack-vienna-students": {
 "cves": [],
@@ -2413,55 +2564,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-30T15:26:18+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T16:31:42+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-30T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-29T00:00:00+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-30T06:30:40+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-23T09:20:53+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-30T15:45:03+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-30T14:40:47+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T18:51:32+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-30T09:06:43+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T17:34:33+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-30T09:27:44+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-30T15:18:58+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
-"newest": "2026-12-30T13:15:00+00:00"
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"newest": "2026-12-30T20:52:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"last_ok": "2026-12-30T22:00:30.035087+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

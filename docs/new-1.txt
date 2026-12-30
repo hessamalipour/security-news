@@ -1,7 +1,14 @@
 NEW (last 24 hours)
-Generated: 2026-12-30 15:59Z
-Page 1 of 1, 62 items total
+Generated: 2026-12-30 22:00Z
+Page 1 of 1, 52 items total
 
+2026-12-30 20:52Z | The Record | Snap to pay $350 million and make sweeping changes in deal over child safety harms | - | https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement
+2026-12-30 20:29Z | Niebezpiecznik | &#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów! | - | https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/
+2026-12-30 19:55Z | The Record | Rhode Island cancels New Year court dates after cyberattack | - | https://therecord.media/rhode-island-cancels-court-dates-after-incident
+2026-12-30 18:51Z | Security Affairs | Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems | - | https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html
+2026-12-30 18:30Z | The Record | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand | - | https://therecord.media/singapore-cyberattacks-hiv-ai
+2026-12-30 17:34Z | SecurityWeek | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities | - | https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+2026-12-30 16:31Z | BleepingComputer | Princess Cruises phishing emails use real customer booking data | - | https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/
 2026-12-30 15:45Z | SANS ISC | People Remember how you Make them Feel, (Wed, Dec 30th) | - | https://isc.sans.edu/diary/rss/33662
 2026-12-30 15:26Z | BleepingComputer | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes | - | https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/
 2026-12-30 15:18Z | The Hacker News | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds | CVE-2026-19490 | https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
@@ -34,33 +41,16 @@ Page 1 of 1, 62 items total
 2026-12-30 05:18Z | The Hacker News | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach | CVE-2020-15175 | https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
 2026-12-30 05:00Z | Help Net Security | Security teams rate human threat hunters above LLMs for catching new attacks | - | https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/
 2026-12-30 02:38Z | The Hacker News | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials | - | https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2027-01-02) | CVE-2026-107105 | https://nvd.nist.gov/vuln/detail/CVE-2026-107105
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability (fix due 2027-01-02) | CVE-2026-149566 | https://nvd.nist.gov/vuln/detail/CVE-2026-149566
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability (fix due 2027-01-02) | CVE-2026-13403 | https://nvd.nist.gov/vuln/detail/CVE-2026-13403
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability (fix due 2027-01-02) | CVE-2026-107101 | https://nvd.nist.gov/vuln/detail/CVE-2026-107101
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability (fix due 2027-01-02) | CVE-2026-94182 | https://nvd.nist.gov/vuln/detail/CVE-2026-94182
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (fix due 2027-01-13) | CVE-2026-160616 | https://nvd.nist.gov/vuln/detail/CVE-2026-160616
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability (fix due 2027-01-13) | CVE-2026-160618 | https://nvd.nist.gov/vuln/detail/CVE-2026-160618
+2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability (fix due 2027-01-02) | CVE-2026-160619 | https://nvd.nist.gov/vuln/detail/CVE-2026-160619
 2026-12-29 21:19Z | The Record | Wyoming latest state to declare state of emergency after series of cyber intrusions | - | https://therecord.media/wyoming-state-government-cyberattacks
 2026-12-29 21:11Z | Security Affairs | Hackers Breach Google Testing Environment and Steal Gemini Code | - | https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html
 2026-12-29 20:36Z | BleepingComputer | PaperCut patches seven flaws exploited in zero-day attacks | - | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 2026-12-29 19:45Z | The Record | Sony notifies players their data may be used for AI training, months after changing privacy policy | - | https://therecord.media/playstation-privacy-policy-ai
 2026-12-29 19:17Z | BleepingComputer | Hackers exploit critical RCE flaw in ByteDance AI agent | CVE-2026-81735 | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
-2026-12-29 18:43Z | Sekurak | Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon). | - | https://sekurak.pl/niezydentyfikowani-atakujacy-wykradli-kod-modeli-ai-od-google-gemini-4-hydrogen-oraz-gemini-4-carbon/
-2026-12-29 18:32Z | Security Affairs | Dutch Banks Face Cyber Threats as Customers Lose Online Access | - | https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html
-2026-12-29 17:58Z | SecurityWeek | Google Working to Identify Hacker Who Stole Gemini AI Code | - | https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/
-2026-12-29 16:45Z | The Record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty | - | https://therecord.media/starlink-hack-vienna-students
-2026-12-29 16:32Z | BleepingComputer | Wyoming declares state of emergency after flood of cyberattacks | - | https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
-2026-12-29 16:11Z | The Hacker News | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack | - | https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
-2026-12-29 16:11Z | The Hacker News | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code | - | https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
-2026-12-29 16:07Z | The Hacker News | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough | - | https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
-2026-12-29 16:06Z | Sekurak | Aplikacja Claude Desktop miała zbierać informacje o sprzęcie, systemie i aktywności niektórych użytkowników | - | https://sekurak.pl/aplikacja-claude-desktop-miala-zbierac-informacje-o-sprzecie-systemie-i-aktywnosci-niektorych-uzytkownikow/
-2026-12-29 15:45Z | The Record | Testing environment for two AI models penetrated by attacker, Google says | - | https://therecord.media/google-gemini-cyberattack-ai
-2026-12-29 15:39Z | SANS ISC | ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th) | - | https://isc.sans.edu/diary/rss/33660
-2026-12-29 15:00Z | BleepingComputer | Google confirms hackers stole Gemini 4 AI model code in breach | - | https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
-2026-12-29 14:43Z | BleepingComputer | Hidden Claude Code data collector used on less than 10% of users | - | https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
-2026-12-29 13:30Z | The Record | Citrix says breach exposed customers’ device management credentials | - | https://therecord.media/citrix-cyberattack-breach-cloud
-2026-12-29 13:27Z | The Record | Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach | - | https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach
-2026-12-29 13:02Z | SecurityWeek | CISO Conversations: James Blake, CISO of CISOs | - | https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
-2026-12-29 13:00Z | SecurityWeek | Red Hat Investigating Ansible Galaxy Hack | - | https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
-2026-12-29 13:00Z | The Record | Russia arrests cybersecurity executive suspected of spying for Ukraine | - | https://therecord.media/russia-ukraine-cyber-arrest-fsb
-2026-12-29 12:55Z | CERT Polska | Vulnerabilities in Windu CMS software | CVE-2026-133670 CVE-2026-136758 | https://cert.pl/en/posts/2026/12/CVE-2026-133670/
-2026-12-29 12:46Z | The Hacker News | New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules | CVE-2026-157642 | https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
-2026-12-29 12:31Z | The Hacker News | Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code | - | https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
-2026-12-29 12:28Z | BleepingComputer | Red Hat takes Ansible Galaxy offline following security breach | - | https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
-2026-12-29 12:15Z | The Hacker News | A Defensive Framework to Mitigate Agentic Attacks | - | https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html
-2026-12-29 12:03Z | The Hacker News | CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws | - | https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
-2026-12-29 11:55Z | CERT Polska | Vulnerabilities in REDCap software | CVE-2026-113586 CVE-2026-113592 | https://cert.pl/en/posts/2026/12/CVE-2026-113586/
