@@ -1,5 +1,14 @@
 {
 "items": {
+"BleepingComputer|https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": {
+"cves": [],
+"date": "2026-12-30T12:51:52+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"source": "BleepingComputer",
+"title": "26-year-old Linux glibc flaw gives hackers root on most distros"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
 "cves": [],
 "date": "2026-12-29T10:56:50+00:00",
@@ -54,6 +63,15 @@
 "source": "BleepingComputer",
 "title": "Hidden Claude Code data collector used on less than 10% of users"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": {
+"cves": [],
+"date": "2026-12-30T13:58:29+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+"source": "BleepingComputer",
+"title": "Apache Software Foundation discloses breach, resets credentials"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
 "cves": [],
 "date": "2026-12-28T21:37:41+00:00",
@@ -89,6 +107,24 @@
 "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "source": "BleepingComputer",
 "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": {
+"cves": [],
+"date": "2026-12-30T09:16:32+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"source": "BleepingComputer",
+"title": "Coinbase says Christmas Day hack didn't affect customer funds"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/": {
+"cves": [],
+"date": "2026-12-30T15:26:18+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+"source": "BleepingComputer",
+"title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": {
 "cves": [],
@@ -164,6 +200,15 @@
 "source": "BleepingComputer",
 "title": "Mistral AI discloses breach, asks users to rotate credentials"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": {
+"cves": [],
+"date": "2026-12-30T08:14:11+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+"source": "BleepingComputer",
+"title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
 "cves": [],
 "date": "2026-12-26T16:49:38+00:00",
@@ -226,6 +271,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
 "source": "BleepingComputer",
 "title": "Vodafone data breach exposes banking details of some UK customers"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": {
+"cves": [],
+"date": "2026-12-30T13:10:18+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+"source": "BleepingComputer",
+"title": "Webinar: Why protecting passwords is no longer enough"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
 "cves": [],
@@ -394,14 +448,16 @@
 "source": "CERT Polska",
 "title": "Vulnerabilities in Sinocare iCan i3 CGM software"
 },
-"CERT Polska|https://cert.pl/en/posts/2026/12/csirt-bughunting/": {
-"cves": [],
-"date": "2026-12-16T11:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
+"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-156502/": {
+"cves": [
+"CVE-2026-156502"
+],
+"date": "2026-12-30T10:55:00+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
 "important": false,
-"link": "https://cert.pl/en/posts/2026/12/csirt-bughunting/",
+"link": "https://cert.pl/en/posts/2026/12/CVE-2026-156502/",
 "source": "CERT Polska",
-"title": "Finding vulnerabilities in CSIRT tools with kosa"
+"title": "Vulnerability in ZKTeco DL-852Q28B-LP camera"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2020-15175": {
 "cves": [
@@ -706,17 +762,6 @@
 "link": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
 "source": "Check Point Research",
 "title": "28th December– Threat Intelligence Report"
-},
-"Check Point Research|https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/": {
-"cves": [
-"CVE-2026-142748"
-],
-"date": "2026-12-16T15:07:30+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
-"source": "Check Point Research",
-"title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS"
 },
 "Help Net Security|https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/": {
 "cves": [],
@@ -1033,6 +1078,15 @@
 "source": "SANS ISC",
 "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)"
 },
+"SANS ISC|https://isc.sans.edu/diary/rss/33662": {
+"cves": [],
+"date": "2026-12-30T15:45:03+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33662",
+"source": "SANS ISC",
+"title": "People Remember how you Make them Feel, (Wed, Dec 30th)"
+},
 "Security Affairs|https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
 "cves": [],
 "date": "2026-12-27T14:51:56+00:00",
@@ -1173,6 +1227,42 @@
 "source": "Security Affairs",
 "title": "Hackers Breach Google Testing Environment and Steal Gemini Code"
 },
+"Security Affairs|https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html": {
+"cves": [],
+"date": "2026-12-30T08:36:09+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+"source": "Security Affairs",
+"title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts"
+},
+"Security Affairs|https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html": {
+"cves": [],
+"date": "2026-12-30T09:53:16+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+"source": "Security Affairs",
+"title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos"
+},
+"Security Affairs|https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html": {
+"cves": [],
+"date": "2026-12-30T12:25:21+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html",
+"source": "Security Affairs",
+"title": "Two Students Hack Starlink Dishes Without Physical Access"
+},
+"Security Affairs|https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html": {
+"cves": [],
+"date": "2026-12-30T14:40:47+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
+"source": "Security Affairs",
+"title": "Cybercrime in 2026: An Industry That Keeps Breaking Records"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1217,6 +1307,15 @@
 "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
 "source": "SecurityWeek",
 "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
+},
+"SecurityWeek|https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": {
+"cves": [],
+"date": "2026-12-30T08:22:42+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": true,
+"link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+"source": "SecurityWeek",
+"title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks"
 },
 "SecurityWeek|https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
 "cves": [],
@@ -1281,6 +1380,15 @@
 "source": "SecurityWeek",
 "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
 },
+"SecurityWeek|https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/": {
+"cves": [],
+"date": "2026-12-30T09:06:43+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+"source": "SecurityWeek",
+"title": "Oscar Health Data Breaches Impact 8.1 Million People"
+},
 "SecurityWeek|https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
 "cves": [],
 "date": "2026-12-28T07:27:09+00:00",
@@ -1335,6 +1443,15 @@
 "source": "SecurityWeek",
 "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
 },
+"SecurityWeek|https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/": {
+"cves": [],
+"date": "2026-12-30T09:03:21+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+"source": "SecurityWeek",
+"title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December"
+},
 "Sekurak|https://sekurak.pl/aplikacja-claude-desktop-miala-zbierac-informacje-o-sprzecie-systemie-i-aktywnosci-niektorych-uzytkownikow/": {
 "cves": [],
 "date": "2026-12-29T16:06:14+00:00",
@@ -1361,6 +1478,15 @@
 "link": "https://sekurak.pl/cyberbezpieczenstwo-w-internecie-wedlug-raportu-banku-pekao/",
 "source": "Sekurak",
 "title": "Cyberbezpieczeństwo w internecie według raportu Banku Pekao"
+},
+"Sekurak|https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/": {
+"cves": [],
+"date": "2026-12-30T09:10:24+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/",
+"source": "Sekurak",
+"title": "Czy wektorem ataku mogą być pliki konfiguracyjne agentów AI? Kulisy kampanii AI Hulud."
 },
 "Sekurak|https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/": {
 "cves": [],
@@ -1416,6 +1542,24 @@
 "source": "Sekurak",
 "title": "Tauron informuje klientów o incydencie / wycieku"
 },
+"Sekurak|https://sekurak.pl/uniwersytet-arizony-odcial-dostep-do-czesci-swoich-systemow-trwa-dochodzenie-w-sprawie-incydentu/": {
+"cves": [],
+"date": "2026-12-30T09:05:25+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://sekurak.pl/uniwersytet-arizony-odcial-dostep-do-czesci-swoich-systemow-trwa-dochodzenie-w-sprawie-incydentu/",
+"source": "Sekurak",
+"title": "Uniwersytet Arizony odciął dostęp do części swoich systemów. Trwa dochodzenie w sprawie incydentu"
+},
+"Sekurak|https://sekurak.pl/wlamanie-do-infrastruktury-alwaysdata-atakujacy-uzyskal-dostep-do-danych-klientow/": {
+"cves": [],
+"date": "2026-12-30T09:20:51+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://sekurak.pl/wlamanie-do-infrastruktury-alwaysdata-atakujacy-uzyskal-dostep-do-danych-klientow/",
+"source": "Sekurak",
+"title": "Włamanie do infrastruktury Alwaysdata. Atakujący uzyskał dostęp do danych klientów"
+},
 "Sekurak|https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/": {
 "cves": [],
 "date": "2026-12-24T13:25:24+00:00",
@@ -1424,6 +1568,15 @@
 "link": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
 "source": "Sekurak",
 "title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV)."
+},
+"Sekurak|https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/": {
+"cves": [],
+"date": "2026-12-30T09:27:44+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": true,
+"link": "https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/",
+"source": "Sekurak",
+"title": "Wyciek danych użytkowników parkingów w Wieluniu"
 },
 "Sekurak|https://sekurak.pl/zhackowali-systemy-it-w-urzedzie-miasta-krakowa/": {
 "cves": [],
@@ -1667,6 +1820,17 @@
 "source": "The Hacker News",
 "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes"
 },
+"The Hacker News|https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": {
+"cves": [
+"CVE-2026-19490"
+],
+"date": "2026-12-30T15:18:58+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+"source": "The Hacker News",
+"title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds"
+},
 "The Hacker News|https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
 "cves": [],
 "date": "2026-12-22T14:53:38+00:00",
@@ -1862,6 +2026,15 @@
 "source": "The Hacker News",
 "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA"
 },
+"The Hacker News|https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": {
+"cves": [],
+"date": "2026-12-30T11:42:48+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+"source": "The Hacker News",
+"title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions"
+},
 "The Hacker News|https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
 "cves": [],
 "date": "2026-12-23T16:50:51+00:00",
@@ -1990,6 +2163,15 @@
 "source": "The Hacker News",
 "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins"
 },
+"The Hacker News|https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html": {
+"cves": [],
+"date": "2026-12-30T07:57:59+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+"source": "The Hacker News",
+"title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos"
+},
 "The Hacker News|https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
 "cves": [],
 "date": "2026-12-24T14:06:20+00:00",
@@ -2007,6 +2189,17 @@
 "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
 "source": "The Hacker News",
 "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
+},
+"The Hacker News|https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
+"cves": [
+"CVE-2026-162355"
+],
+"date": "2026-12-30T15:07:26+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+"source": "The Hacker News",
+"title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls"
 },
 "The Hacker News|https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
 "cves": [],
@@ -2063,6 +2256,15 @@
 "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
 "source": "The Hacker News",
 "title": "Why Helpdesk Verification Has to Work Both Ways"
+},
+"The Record|https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
+"cves": [],
+"date": "2026-12-30T13:00:00+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+"source": "The Record",
+"title": "AI agents breached dozens of systems in Uzbekistan hacking campaign"
 },
 "The Record|https://therecord.media/arizona-cyberattack-university-ai": {
 "cves": [],
@@ -2145,6 +2347,15 @@
 "source": "The Record",
 "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine"
 },
+"The Record|https://therecord.media/slovakia-cyberattack-government-office": {
+"cves": [],
+"date": "2026-12-30T13:15:00+00:00",
+"first_seen": "2026-12-30T15:59:37.418746+00:00",
+"important": false,
+"link": "https://therecord.media/slovakia-cyberattack-government-office",
+"source": "The Record",
+"title": "Slovakia confirms cyberattack on government systems"
+},
 "The Record|https://therecord.media/starlink-hack-vienna-students": {
 "cves": [],
 "date": "2026-12-29T16:45:00+00:00",
@@ -2202,55 +2413,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T20:36:45+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T15:26:18+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T12:55:00+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
 "newest": "2026-12-29T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
 "newest": "2026-12-30T06:30:40+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
 "newest": "2026-12-23T09:20:53+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T15:39:31+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T15:45:03+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T21:11:23+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T14:40:47+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-30T07:23:20+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T09:06:43+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T18:43:26+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T09:27:44+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-30T05:18:45+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T15:18:58+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
-"newest": "2026-12-29T21:19:00+00:00"
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
+"newest": "2026-12-30T13:15:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-30T07:50:31.360904+00:00",
+"last_ok": "2026-12-30T15:59:37.418746+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
