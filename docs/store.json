@@ -308,6 +308,15 @@
 "source": "BleepingComputer",
 "title": "New Vim flaw allows Linux, macOS command execution when opening files"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": {
+"cves": [],
+"date": "2026-12-31T20:56:54+00:00",
+"first_seen": "2026-12-31T23:28:01.906899+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+"source": "BleepingComputer",
+"title": "Virginia declares state of emergency over escalating AI cyberattacks"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
 "cves": [],
 "date": "2026-12-27T16:40:59+00:00",
@@ -512,6 +521,15 @@
 "link": "https://cert.pl/en/posts/2026/12/CVE-2026-156502/",
 "source": "CERT Polska",
 "title": "Vulnerability in ZKTeco DL-852Q28B-LP camera"
+},
+"CERT Polska|https://cert.pl/en/posts/2026/12/working-on-cti-accross-borders/": {
+"cves": [],
+"date": "2026-12-31T14:00:00+00:00",
+"first_seen": "2026-12-31T23:28:01.906899+00:00",
+"important": false,
+"link": "https://cert.pl/en/posts/2026/12/working-on-cti-accross-borders/",
+"source": "CERT Polska",
+"title": "Working on CTI across borders"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2020-15175": {
 "cves": [
@@ -820,6 +838,17 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
 "source": "CISA KEV",
 "title": "EXPLOITED: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability (fix due 2027-01-02)"
+},
+"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-160777": {
+"cves": [
+"CVE-2026-160777"
+],
+"date": "2026-12-31T00:00:00+00:00",
+"first_seen": "2026-12-31T23:28:01.906899+00:00",
+"important": true,
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+"source": "CISA KEV",
+"title": "EXPLOITED: Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2027-01-03)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-161211": {
 "cves": [
@@ -1459,6 +1488,15 @@
 "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
 "source": "Security Affairs",
 "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog"
+},
+"Security Affairs|https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html": {
+"cves": [],
+"date": "2026-12-31T18:11:06+00:00",
+"first_seen": "2026-12-31T23:28:01.906899+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+"source": "Security Affairs",
+"title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion"
 },
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
@@ -2812,55 +2850,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
-"newest": "2026-12-31T16:14:11+00:00"
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"newest": "2026-12-31T20:56:54+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
-"newest": "2026-12-30T10:55:00+00:00"
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
-"newest": "2026-12-30T00:00:00+00:00"
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T12:39:55+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
-"newest": "2026-12-31T14:52:02+00:00"
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"newest": "2026-12-31T18:11:06+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T15:17:26+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"last_ok": "2026-12-31T23:28:01.906899+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
