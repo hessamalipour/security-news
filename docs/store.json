@@ -209,6 +209,15 @@
 "source": "BleepingComputer",
 "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": {
+"cves": [],
+"date": "2026-12-30T22:47:28+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"source": "BleepingComputer",
+"title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
 "cves": [],
 "date": "2026-12-26T16:49:38+00:00",
@@ -512,17 +521,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability (fix due 2026-12-26)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-133146": {
-"cves": [
-"CVE-2026-133146"
-],
-"date": "2026-12-17T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-"source": "CISA KEV",
-"title": "EXPLOITED: Ping Identity PingAM - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (fix due 2026-12-20)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-13403": {
 "cves": [
 "CVE-2026-13403"
@@ -655,17 +653,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability (fix due 2027-01-02)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-151754": {
-"cves": [
-"CVE-2026-151754"
-],
-"date": "2026-12-17T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-"source": "CISA KEV",
-"title": "EXPLOITED: Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability (fix due 2026-12-20)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152070": {
 "cves": [
 "CVE-2026-152070"
@@ -698,17 +685,6 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
 "source": "CISA KEV",
 "title": "EXPLOITED: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-31)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-154269": {
-"cves": [
-"CVE-2026-154269"
-],
-"date": "2026-12-17T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-"source": "CISA KEV",
-"title": "EXPLOITED: Drupal Core - Drupal Core Missing Authorization Vulnerability (fix due 2026-12-20)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155111": {
 "cves": [
@@ -1378,6 +1354,18 @@
 "source": "Security Affairs",
 "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems"
 },
+"Security Affairs|https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+"cves": [
+"CVE-2020-15175",
+"CVE-2026-52728"
+],
+"date": "2026-12-30T23:00:00+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"source": "Security Affairs",
+"title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1746,6 +1734,15 @@
 "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
 "source": "The Hacker News",
 "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+},
+"The Hacker News|https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+"cves": [],
+"date": "2026-12-31T01:14:13+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"source": "The Hacker News",
+"title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure"
 },
 "The Hacker News|https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
 "cves": [],
@@ -2186,6 +2183,15 @@
 "source": "The Hacker News",
 "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation"
 },
+"The Hacker News|https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": {
+"cves": [],
+"date": "2026-12-31T02:17:50+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"source": "The Hacker News",
+"title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries"
+},
 "The Hacker News|https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
 "cves": [],
 "date": "2026-12-22T08:51:20+00:00",
@@ -2381,6 +2387,15 @@
 "source": "The Hacker News",
 "title": "Why Helpdesk Verification Has to Work Both Ways"
 },
+"The Hacker News|https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
+"cves": [],
+"date": "2026-12-31T01:18:44+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+"source": "The Hacker News",
+"title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts"
+},
 "The Record|https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
 "cves": [],
 "date": "2026-12-30T13:00:00+00:00",
@@ -2452,6 +2467,15 @@
 "link": "https://therecord.media/google-gemini-cyberattack-ai",
 "source": "The Record",
 "title": "Testing environment for two AI models penetrated by attacker, Google says"
+},
+"The Record|https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades": {
+"cves": [],
+"date": "2026-12-30T22:00:00+00:00",
+"first_seen": "2026-12-31T02:32:20.397230+00:00",
+"important": false,
+"link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+"source": "The Record",
+"title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now"
 },
 "The Record|https://therecord.media/playstation-privacy-policy-ai": {
 "cves": [],
@@ -2564,55 +2588,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
-"newest": "2026-12-30T16:31:42+00:00"
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"newest": "2026-12-30T22:47:28+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T06:30:40+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T15:45:03+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
-"newest": "2026-12-30T18:51:32+00:00"
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"newest": "2026-12-30T23:00:00+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T17:34:33+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-30T09:27:44+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
-"newest": "2026-12-30T15:18:58+00:00"
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"newest": "2026-12-31T02:17:50+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
-"newest": "2026-12-30T20:52:00+00:00"
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"newest": "2026-12-30T22:00:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-30T22:00:30.035087+00:00",
+"last_ok": "2026-12-31T02:32:20.397230+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

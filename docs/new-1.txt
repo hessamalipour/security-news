@@ -1,7 +1,13 @@
 NEW (last 24 hours)
-Generated: 2026-12-30 22:00Z
-Page 1 of 1, 52 items total
+Generated: 2026-12-31 02:32Z
+Page 1 of 1, 45 items total
 
+2026-12-31 02:17Z | The Hacker News | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries | - | https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
+2026-12-31 01:18Z | The Hacker News | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts | - | https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+2026-12-31 01:14Z | The Hacker News | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure | - | https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
+2026-12-30 23:00Z | Security Affairs | U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog | CVE-2020-15175 CVE-2026-52728 | https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+2026-12-30 22:47Z | BleepingComputer | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography | - | https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
+2026-12-30 22:00Z | The Record | Intelligence and security agencies specify four cryptologic algorithms that need attention now | - | https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades
 2026-12-30 20:52Z | The Record | Snap to pay $350 million and make sweeping changes in deal over child safety harms | - | https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement
 2026-12-30 20:29Z | Niebezpiecznik | &#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów! | - | https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/
 2026-12-30 19:55Z | The Record | Rhode Island cancels New Year court dates after cyberattack | - | https://therecord.media/rhode-island-cancels-court-dates-after-incident
@@ -41,16 +47,3 @@ Page 1 of 1, 52 items total
 2026-12-30 05:18Z | The Hacker News | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach | CVE-2020-15175 | https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
 2026-12-30 05:00Z | Help Net Security | Security teams rate human threat hunters above LLMs for catching new attacks | - | https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/
 2026-12-30 02:38Z | The Hacker News | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials | - | https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2027-01-02) | CVE-2026-107105 | https://nvd.nist.gov/vuln/detail/CVE-2026-107105
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability (fix due 2027-01-02) | CVE-2026-149566 | https://nvd.nist.gov/vuln/detail/CVE-2026-149566
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability (fix due 2027-01-02) | CVE-2026-13403 | https://nvd.nist.gov/vuln/detail/CVE-2026-13403
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability (fix due 2027-01-02) | CVE-2026-107101 | https://nvd.nist.gov/vuln/detail/CVE-2026-107101
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability (fix due 2027-01-02) | CVE-2026-94182 | https://nvd.nist.gov/vuln/detail/CVE-2026-94182
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (fix due 2027-01-13) | CVE-2026-160616 | https://nvd.nist.gov/vuln/detail/CVE-2026-160616
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability (fix due 2027-01-13) | CVE-2026-160618 | https://nvd.nist.gov/vuln/detail/CVE-2026-160618
-2026-12-30 00:00Z | CISA KEV | EXPLOITED: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability (fix due 2027-01-02) | CVE-2026-160619 | https://nvd.nist.gov/vuln/detail/CVE-2026-160619
-2026-12-29 21:19Z | The Record | Wyoming latest state to declare state of emergency after series of cyber intrusions | - | https://therecord.media/wyoming-state-government-cyberattacks
-2026-12-29 21:11Z | Security Affairs | Hackers Breach Google Testing Environment and Steal Gemini Code | - | https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html
-2026-12-29 20:36Z | BleepingComputer | PaperCut patches seven flaws exploited in zero-day attacks | - | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
-2026-12-29 19:45Z | The Record | Sony notifies players their data may be used for AI training, months after changing privacy policy | - | https://therecord.media/playstation-privacy-policy-ai
-2026-12-29 19:17Z | BleepingComputer | Hackers exploit critical RCE flaw in ByteDance AI agent | CVE-2026-81735 | https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
