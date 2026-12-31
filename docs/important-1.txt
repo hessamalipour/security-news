@@ -1,7 +1,8 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-31 02:32Z
-Page 1 of 1, 79 items total
+Generated: 2026-12-31 09:49Z
+Page 1 of 1, 80 items total
 
+2026-12-31 08:48Z | The Hacker News | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut | CVE-2026-107101 | https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
 2026-12-30 15:18Z | The Hacker News | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds | CVE-2026-19490 | https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
 2026-12-30 15:07Z | The Hacker News | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls | CVE-2026-162355 | https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
 2026-12-30 09:27Z | Sekurak | Wyciek danych użytkowników parkingów w Wieluniu | - | https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/

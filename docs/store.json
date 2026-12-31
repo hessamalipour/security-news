@@ -281,6 +281,15 @@
 "source": "BleepingComputer",
 "title": "Singapore healthcare data breach impacts 1.1 million people"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
+"cves": [],
+"date": "2026-12-31T08:15:23+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+"source": "BleepingComputer",
+"title": "Vim flaw lets a crafted text file run commands when opened"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
 "cves": [],
 "date": "2026-12-27T16:40:59+00:00",
@@ -1007,6 +1016,33 @@
 "source": "Help Net Security",
 "title": "Phishers favor free services provided by Google and Cloudflare"
 },
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/": {
+"cves": [],
+"date": "2026-12-31T05:00:21+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+"source": "Help Net Security",
+"title": "Your AI agent just went rogue, and there’s probably no incident plan"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/": {
+"cves": [],
+"date": "2026-12-31T06:00:49+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+"source": "Help Net Security",
+"title": "Chicane: Open-source deception proxy for AI attackers"
+},
+"Help Net Security|https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/": {
+"cves": [],
+"date": "2026-12-31T05:30:46+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+"source": "Help Net Security",
+"title": "The identity security blind spots attackers are counting on"
+},
 "Niebezpiecznik|https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/": {
 "cves": [],
 "date": "2026-12-30T20:29:22+00:00",
@@ -1555,6 +1591,15 @@
 "source": "SecurityWeek",
 "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
 },
+"SecurityWeek|https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/": {
+"cves": [],
+"date": "2026-12-31T08:33:19+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+"source": "SecurityWeek",
+"title": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
+},
 "SecurityWeek|https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/": {
 "cves": [],
 "date": "2026-12-30T09:03:21+00:00",
@@ -1581,6 +1626,15 @@
 "link": "https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/",
 "source": "Sekurak",
 "title": "Chyba największy cyberatak na Kraków ever. “Większość elektronicznych usług magistratu pozostaje niedostępna”"
+},
+"Sekurak|https://sekurak.pl/cyberbezpieczenstwo-bankowosci-internetowej-i-mobilnej-wedlug-raportu-banku-pekao/": {
+"cves": [],
+"date": "2026-12-31T09:45:47+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://sekurak.pl/cyberbezpieczenstwo-bankowosci-internetowej-i-mobilnej-wedlug-raportu-banku-pekao/",
+"source": "Sekurak",
+"title": "Cyberbezpieczeństwo bankowości internetowej i mobilnej według raportu Banku Pekao"
 },
 "Sekurak|https://sekurak.pl/cyberbezpieczenstwo-w-internecie-wedlug-raportu-banku-pekao/": {
 "cves": [],
@@ -1744,6 +1798,15 @@
 "source": "The Hacker News",
 "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure"
 },
+"The Hacker News|https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+"cves": [],
+"date": "2026-12-31T08:51:31+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+"source": "The Hacker News",
+"title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+},
 "The Hacker News|https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
 "cves": [],
 "date": "2026-12-22T12:01:04+00:00",
@@ -1831,6 +1894,17 @@
 "source": "The Hacker News",
 "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
 },
+"The Hacker News|https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+"cves": [
+"CVE-2026-107101"
+],
+"date": "2026-12-31T08:48:35+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+"source": "The Hacker News",
+"title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+},
 "The Hacker News|https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
 "cves": [],
 "date": "2026-12-29T12:03:05+00:00",
@@ -1913,6 +1987,15 @@
 "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
 "source": "The Hacker News",
 "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+},
+"The Hacker News|https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": {
+"cves": [],
+"date": "2026-12-31T08:34:19+00:00",
+"first_seen": "2026-12-31T09:49:52.646066+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+"source": "The Hacker News",
+"title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
 },
 "The Hacker News|https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
 "cves": [],
@@ -2588,55 +2671,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
-"newest": "2026-12-30T22:47:28+00:00"
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"newest": "2026-12-31T08:15:23+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
-"newest": "2026-12-30T06:30:40+00:00"
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T15:45:03+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T23:00:00+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
-"newest": "2026-12-30T17:34:33+00:00"
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"newest": "2026-12-31T08:33:19+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
-"newest": "2026-12-30T09:27:44+00:00"
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
-"newest": "2026-12-31T02:17:50+00:00"
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"newest": "2026-12-31T08:51:31+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-30T22:00:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-31T02:32:20.397230+00:00",
+"last_ok": "2026-12-31T09:49:52.646066+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
