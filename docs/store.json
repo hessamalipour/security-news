@@ -45,6 +45,15 @@
 "source": "BleepingComputer",
 "title": "Academic publishing giant Springer Nature hit by cyberattack"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": {
+"cves": [],
+"date": "2026-12-31T16:14:11+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"source": "BleepingComputer",
+"title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": {
 "cves": [],
 "date": "2026-12-28T15:23:54+00:00",
@@ -281,6 +290,15 @@
 "source": "BleepingComputer",
 "title": "Singapore healthcare data breach impacts 1.1 million people"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
+"cves": [],
+"date": "2026-12-31T15:49:47+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+"source": "BleepingComputer",
+"title": "Vail Resorts data breach exposed personal info of 8.9 million guests"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
 "cves": [],
 "date": "2026-12-31T08:15:23+00:00",
@@ -288,7 +306,7 @@
 "important": false,
 "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
 "source": "BleepingComputer",
-"title": "Vim flaw lets a crafted text file run commands when opened"
+"title": "New Vim flaw allows Linux, macOS command execution when opening files"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
 "cves": [],
@@ -316,6 +334,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
 "source": "BleepingComputer",
 "title": "Wyoming declares state of emergency after flood of cyberattacks"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+"cves": [],
+"date": "2026-12-31T14:45:30+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+"source": "BleepingComputer",
+"title": "Zoho confirms data breach after hackers compromise employee accounts"
 },
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-113586/": {
 "cves": [
@@ -1205,6 +1232,15 @@
 "source": "SANS ISC",
 "title": "People Remember how you Make them Feel, (Wed, Dec 30th)"
 },
+"SANS ISC|https://isc.sans.edu/diary/rss/33664": {
+"cves": [],
+"date": "2026-12-31T12:39:55+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://isc.sans.edu/diary/rss/33664",
+"source": "SANS ISC",
+"title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)"
+},
 "Security Affairs|https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
 "cves": [],
 "date": "2026-12-27T14:51:56+00:00",
@@ -1402,6 +1438,28 @@
 "source": "Security Affairs",
 "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog"
 },
+"Security Affairs|https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html": {
+"cves": [],
+"date": "2026-12-31T10:35:00+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html",
+"source": "Security Affairs",
+"title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration"
+},
+"Security Affairs|https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+"cves": [
+"CVE-2026-107101",
+"CVE-2026-13403",
+"CVE-2026-94182"
+],
+"date": "2026-12-31T14:52:02+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"source": "Security Affairs",
+"title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -1501,6 +1559,15 @@
 "source": "SecurityWeek",
 "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
 },
+"SecurityWeek|https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": {
+"cves": [],
+"date": "2026-12-31T10:47:21+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": true,
+"link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+"source": "SecurityWeek",
+"title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
+},
 "SecurityWeek|https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
 "cves": [],
 "date": "2026-12-25T12:33:46+00:00",
@@ -1573,6 +1640,17 @@
 "source": "SecurityWeek",
 "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
 },
+"SecurityWeek|https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/": {
+"cves": [
+"CVE-2026-149566"
+],
+"date": "2026-12-31T10:30:44+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": true,
+"link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+"source": "SecurityWeek",
+"title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+},
 "SecurityWeek|https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/": {
 "cves": [],
 "date": "2026-12-24T12:25:47+00:00",
@@ -1608,6 +1686,15 @@
 "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
 "source": "SecurityWeek",
 "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December"
+},
+"SecurityWeek|https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/": {
+"cves": [],
+"date": "2026-12-31T10:11:07+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+"source": "SecurityWeek",
+"title": "Zoho Customer Data Exfiltrated in Social Engineering Attack"
 },
 "Sekurak|https://sekurak.pl/aplikacja-claude-desktop-miala-zbierac-informacje-o-sprzecie-systemie-i-aktywnosci-niektorych-uzytkownikow/": {
 "cves": [],
@@ -1969,6 +2056,15 @@
 "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
 "source": "The Hacker News",
 "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers"
+},
+"The Hacker News|https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+"cves": [],
+"date": "2026-12-31T11:54:01+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+"source": "The Hacker News",
+"title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
 },
 "The Hacker News|https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": {
 "cves": [],
@@ -2470,6 +2566,15 @@
 "source": "The Hacker News",
 "title": "Why Helpdesk Verification Has to Work Both Ways"
 },
+"The Hacker News|https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+"cves": [],
+"date": "2026-12-31T15:17:26+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": true,
+"link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+"source": "The Hacker News",
+"title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+},
 "The Hacker News|https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
 "cves": [],
 "date": "2026-12-31T01:18:44+00:00",
@@ -2496,6 +2601,15 @@
 "link": "https://therecord.media/arizona-cyberattack-university-ai",
 "source": "The Record",
 "title": "University of Arizona delays classes after cyberattack"
+},
+"The Record|https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": {
+"cves": [],
+"date": "2026-12-31T14:37:00+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+"source": "The Record",
+"title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand"
 },
 "The Record|https://therecord.media/citrix-cyberattack-breach-cloud": {
 "cves": [],
@@ -2533,6 +2647,15 @@
 "source": "The Record",
 "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
 },
+"The Record|https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+"cves": [],
+"date": "2026-12-31T11:00:00+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+"source": "The Record",
+"title": "European banks shut off online services as cyberattacks surge"
+},
 "The Record|https://therecord.media/france-cyberattack-ransomware-anubis": {
 "cves": [],
 "date": "2026-12-28T14:45:00+00:00",
@@ -2541,6 +2664,15 @@
 "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
 "source": "The Record",
 "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
+},
+"The Record|https://therecord.media/france-cyberattacks-website-offline": {
+"cves": [],
+"date": "2026-12-31T14:15:00+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://therecord.media/france-cyberattacks-website-offline",
+"source": "The Record",
+"title": "France pulls the plug on state websites amid ‘unprecedented’ hacks"
 },
 "The Record|https://therecord.media/google-gemini-cyberattack-ai": {
 "cves": [],
@@ -2614,6 +2746,15 @@
 "source": "The Record",
 "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms"
 },
+"The Record|https://therecord.media/spain-football-rfef-cyberattack": {
+"cves": [],
+"date": "2026-12-31T13:15:00+00:00",
+"first_seen": "2026-12-31T17:51:09.041199+00:00",
+"important": false,
+"link": "https://therecord.media/spain-football-rfef-cyberattack",
+"source": "The Record",
+"title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window"
+},
 "The Record|https://therecord.media/starlink-hack-vienna-students": {
 "cves": [],
 "date": "2026-12-29T16:45:00+00:00",
@@ -2671,55 +2812,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-31T08:15:23+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T16:14:11+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-30T10:55:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-30T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-30T15:45:03+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T12:39:55+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-30T23:00:00+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T14:52:02+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-31T08:33:19+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-31T08:51:31+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T15:17:26+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
-"newest": "2026-12-30T22:00:00+00:00"
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
+"newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-31T09:49:52.646066+00:00",
+"last_ok": "2026-12-31T17:51:09.041199+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }

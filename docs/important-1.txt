@@ -1,7 +1,10 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-31 09:49Z
-Page 1 of 1, 80 items total
+Generated: 2026-12-31 17:51Z
+Page 1 of 1, 83 items total
 
+2026-12-31 15:17Z | The Hacker News | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | - | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+2026-12-31 10:47Z | SecurityWeek | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor | - | https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+2026-12-31 10:30Z | SecurityWeek | Third VMware vCenter Flaw Flagged as Exploited in Two Months | CVE-2026-149566 | https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
 2026-12-31 08:48Z | The Hacker News | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut | CVE-2026-107101 | https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
 2026-12-30 15:18Z | The Hacker News | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds | CVE-2026-19490 | https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
 2026-12-30 15:07Z | The Hacker News | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls | CVE-2026-162355 | https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
