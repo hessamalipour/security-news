@@ -1,6 +1,6 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2026-12-31 23:28Z
-Page 1 of 1, 84 items total
+Generated: 2027-01-01 03:59Z
+Page 1 of 1, 74 items total
 
 2026-12-31 15:17Z | The Hacker News | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | - | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 2026-12-31 10:47Z | SecurityWeek | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor | - | https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
@@ -76,13 +76,3 @@ Page 1 of 1, 84 items total
 2026-12-22 02:39Z | The Hacker News | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | CVE-2026-145459 | https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
 2026-12-22 00:00Z | CISA KEV | EXPLOITED: ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability (fix due 2026-12-25) | CVE-2026-138442 | https://nvd.nist.gov/vuln/detail/CVE-2026-138442
 2026-12-22 00:00Z | CISA KEV | EXPLOITED: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability (fix due 2026-12-25) | CVE-2026-145459 | https://nvd.nist.gov/vuln/detail/CVE-2026-145459
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability (fix due 2026-12-21) | CVE-2026-146857 | https://nvd.nist.gov/vuln/detail/CVE-2026-146857
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21) | CVE-2026-146859 | https://nvd.nist.gov/vuln/detail/CVE-2026-146859
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (fix due 2026-12-21) | CVE-2026-146868 | https://nvd.nist.gov/vuln/detail/CVE-2026-146868
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability (fix due 2026-12-21) | CVE-2026-146879 | https://nvd.nist.gov/vuln/detail/CVE-2026-146879
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21) | CVE-2026-146888 | https://nvd.nist.gov/vuln/detail/CVE-2026-146888
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability (fix due 2027-01-01) | CVE-2026-152070 | https://nvd.nist.gov/vuln/detail/CVE-2026-152070
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability (fix due 2027-01-01) | CVE-2026-152079 | https://nvd.nist.gov/vuln/detail/CVE-2026-152079
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (fix due 2026-12-21) | CVE-2026-155111 | https://nvd.nist.gov/vuln/detail/CVE-2026-155111
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21) | CVE-2026-155112 | https://nvd.nist.gov/vuln/detail/CVE-2026-155112
-2026-12-18 00:00Z | CISA KEV | EXPLOITED: Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability (fix due 2026-12-21) | CVE-2026-155117 | https://nvd.nist.gov/vuln/detail/CVE-2026-155117

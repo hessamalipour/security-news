@@ -630,61 +630,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability (fix due 2026-12-25)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146857": {
-"cves": [
-"CVE-2026-146857"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146859": {
-"cves": [
-"CVE-2026-146859"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146868": {
-"cves": [
-"CVE-2026-146868"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146879": {
-"cves": [
-"CVE-2026-146879"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-146888": {
-"cves": [
-"CVE-2026-146888"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-149358": {
 "cves": [
 "CVE-2026-149358"
@@ -707,28 +652,6 @@
 "source": "CISA KEV",
 "title": "EXPLOITED: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability (fix due 2027-01-02)"
 },
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152070": {
-"cves": [
-"CVE-2026-152070"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-"source": "CISA KEV",
-"title": "EXPLOITED: Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability (fix due 2027-01-01)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152079": {
-"cves": [
-"CVE-2026-152079"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-"source": "CISA KEV",
-"title": "EXPLOITED: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability (fix due 2027-01-01)"
-},
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-152654": {
 "cves": [
 "CVE-2026-152654"
@@ -739,39 +662,6 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
 "source": "CISA KEV",
 "title": "EXPLOITED: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (fix due 2026-12-31)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155111": {
-"cves": [
-"CVE-2026-155111"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155112": {
-"cves": [
-"CVE-2026-155112"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability (fix due 2026-12-21)"
-},
-"CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155117": {
-"cves": [
-"CVE-2026-155117"
-],
-"date": "2026-12-18T00:00:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": true,
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-"source": "CISA KEV",
-"title": "EXPLOITED: Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability (fix due 2026-12-21)"
 },
 "CISA KEV|https://nvd.nist.gov/vuln/detail/CVE-2026-155261": {
 "cves": [
@@ -1143,24 +1033,6 @@
 "link": "https://niebezpiecznik.pl/post/zostal-ci-budzet-szkoleniowy-do-wydania-na-2026-nie-pozwol-mu-przepasc-kup-vouchery-niebezpiecznika/",
 "source": "Niebezpiecznik",
 "title": "Został Ci budżet szkoleniowy do wydania na 2026? Nie pozwól mu przepaść! Kup vouchery Niebezpiecznika!"
-},
-"SANS ISC|https://isc.sans.edu/diary/rss/33636": {
-"cves": [],
-"date": "2026-12-18T01:04:20+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://isc.sans.edu/diary/rss/33636",
-"source": "SANS ISC",
-"title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)"
-},
-"SANS ISC|https://isc.sans.edu/diary/rss/33640": {
-"cves": [],
-"date": "2026-12-18T03:05:10+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://isc.sans.edu/diary/rss/33640",
-"source": "SANS ISC",
-"title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)"
 },
 "SANS ISC|https://isc.sans.edu/diary/rss/33642": {
 "cves": [],
@@ -2622,6 +2494,15 @@
 "source": "The Hacker News",
 "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts"
 },
+"The Hacker News|https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+"cves": [],
+"date": "2027-01-01T02:03:26+00:00",
+"first_seen": "2027-01-01T03:59:41.469487+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+"source": "The Hacker News",
+"title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+},
 "The Record|https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
 "cves": [],
 "date": "2026-12-30T13:00:00+00:00",
@@ -2850,55 +2731,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T20:56:54+00:00"
 },
 "CERT Polska": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T12:39:55+00:00"
 },
 "Security Affairs": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T18:11:06+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
-"newest": "2026-12-31T15:17:26+00:00"
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"newest": "2027-01-01T02:03:26+00:00"
 },
 "The Record": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2026-12-31T23:28:01.906899+00:00",
+"last_ok": "2027-01-01T03:59:41.469487+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
