@@ -1,7 +1,14 @@
 NEW (last 24 hours)
-Generated: 2027-01-01 03:59Z
-Page 1 of 1, 28 items total
+Generated: 2027-01-01 12:40Z
+Page 1 of 1, 26 items total
 
+2027-01-01 11:34Z | Security Affairs | Cyberattacks Disrupt Services of European Banks | - | https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html
+2027-01-01 11:30Z | The Hacker News | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | - | https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+2027-01-01 11:20Z | The Hacker News | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | - | https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+2027-01-01 10:32Z | The Hacker News | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years | - | https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+2027-01-01 07:02Z | The Hacker News | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | - | https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+2027-01-01 06:54Z | The Hacker News | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | - | https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+2027-01-01 05:47Z | The Hacker News | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation | CVE-2026-160777 | https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
 2027-01-01 02:03Z | The Hacker News | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories | - | https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
 2026-12-31 20:56Z | BleepingComputer | Virginia declares state of emergency over escalating AI cyberattacks | - | https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
 2026-12-31 18:11Z | Security Affairs | AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion | - | https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html
@@ -21,12 +28,3 @@ Page 1 of 1, 28 items total
 2026-12-31 10:35Z | Security Affairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration | - | https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html
 2026-12-31 10:30Z | SecurityWeek | Third VMware vCenter Flaw Flagged as Exploited in Two Months | CVE-2026-149566 | https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
 2026-12-31 10:11Z | SecurityWeek | Zoho Customer Data Exfiltrated in Social Engineering Attack | - | https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
-2026-12-31 09:45Z | Sekurak | Cyberbezpieczeństwo bankowości internetowej i mobilnej według raportu Banku Pekao | - | https://sekurak.pl/cyberbezpieczenstwo-bankowosci-internetowej-i-mobilnej-wedlug-raportu-banku-pekao/
-2026-12-31 08:51Z | The Hacker News | Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft | - | https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
-2026-12-31 08:48Z | The Hacker News | CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut | CVE-2026-107101 | https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
-2026-12-31 08:34Z | The Hacker News | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices | - | https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html
-2026-12-31 08:33Z | SecurityWeek | US Government Names Crypto Algorithms at Risk From AI Discoveries | - | https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
-2026-12-31 08:15Z | BleepingComputer | New Vim flaw allows Linux, macOS command execution when opening files | - | https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
-2026-12-31 06:00Z | Help Net Security | Chicane: Open-source deception proxy for AI attackers | - | https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/
-2026-12-31 05:30Z | Help Net Security | The identity security blind spots attackers are counting on | - | https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/
-2026-12-31 05:00Z | Help Net Security | Your AI agent just went rogue, and there’s probably no incident plan | - | https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/

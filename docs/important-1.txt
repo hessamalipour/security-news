@@ -1,7 +1,8 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2027-01-01 03:59Z
-Page 1 of 1, 74 items total
+Generated: 2027-01-01 12:40Z
+Page 1 of 1, 75 items total
 
+2027-01-01 11:30Z | The Hacker News | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | - | https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 2026-12-31 15:17Z | The Hacker News | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | - | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 2026-12-31 10:47Z | SecurityWeek | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor | - | https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
 2026-12-31 10:30Z | SecurityWeek | Third VMware vCenter Flaw Flagged as Exploited in Two Months | CVE-2026-149566 | https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/

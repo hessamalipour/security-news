@@ -486,31 +486,6 @@
 "source": "CERT Polska",
 "title": "Vulnerabilities in Invoice Ninja software"
 },
-"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-154209/": {
-"cves": [
-"CVE-2026-154209",
-"CVE-2026-154210",
-"CVE-2026-154212"
-],
-"date": "2026-12-18T08:55:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://cert.pl/en/posts/2026/12/CVE-2026-154209/",
-"source": "CERT Polska",
-"title": "Vulnerabilities in SiBionics GS3 CGM software"
-},
-"CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-154243/": {
-"cves": [
-"CVE-2026-154243",
-"CVE-2026-154246"
-],
-"date": "2026-12-18T09:55:00+00:00",
-"first_seen": "2026-12-28T20:22:40.357478+00:00",
-"important": false,
-"link": "https://cert.pl/en/posts/2026/12/CVE-2026-154243/",
-"source": "CERT Polska",
-"title": "Vulnerabilities in Sinocare iCan i3 CGM software"
-},
 "CERT Polska|https://cert.pl/en/posts/2026/12/CVE-2026-156502/": {
 "cves": [
 "CVE-2026-156502"
@@ -1369,6 +1344,15 @@
 "link": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
 "source": "Security Affairs",
 "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion"
+},
+"Security Affairs|https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html": {
+"cves": [],
+"date": "2027-01-01T11:34:47+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+"source": "Security Affairs",
+"title": "Cyberattacks Disrupt Services of European Banks"
 },
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
@@ -2494,6 +2478,53 @@
 "source": "The Hacker News",
 "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts"
 },
+"The Hacker News|https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": {
+"cves": [],
+"date": "2027-01-01T11:30:00+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": true,
+"link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+"source": "The Hacker News",
+"title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count"
+},
+"The Hacker News|https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
+"cves": [],
+"date": "2027-01-01T10:32:44+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"source": "The Hacker News",
+"title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+},
+"The Hacker News|https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+"cves": [
+"CVE-2026-160777"
+],
+"date": "2027-01-01T05:47:13+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+"source": "The Hacker News",
+"title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+},
+"The Hacker News|https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+"cves": [],
+"date": "2027-01-01T07:02:29+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"source": "The Hacker News",
+"title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+},
+"The Hacker News|https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
+"cves": [],
+"date": "2027-01-01T11:20:28+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+"source": "The Hacker News",
+"title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+},
 "The Hacker News|https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
 "cves": [],
 "date": "2027-01-01T02:03:26+00:00",
@@ -2502,6 +2533,15 @@
 "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
 "source": "The Hacker News",
 "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+},
+"The Hacker News|https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+"cves": [],
+"date": "2027-01-01T06:54:38+00:00",
+"first_seen": "2027-01-01T12:40:10.045533+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+"source": "The Hacker News",
+"title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
 },
 "The Record|https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
 "cves": [],
@@ -2731,55 +2771,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T20:56:54+00:00"
 },
 "CERT Polska": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T12:39:55+00:00"
 },
 "Security Affairs": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
-"newest": "2026-12-31T18:11:06+00:00"
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
+"newest": "2027-01-01T11:34:47+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
-"newest": "2027-01-01T02:03:26+00:00"
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
+"newest": "2027-01-01T11:30:00+00:00"
 },
 "The Record": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2027-01-01T03:59:41.469487+00:00",
+"last_ok": "2027-01-01T12:40:10.045533+00:00",
 "newest": "2026-12-25T13:35:27+00:00"
 }
 }
