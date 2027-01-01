@@ -1,7 +1,14 @@
 NEW (last 24 hours)
-Generated: 2027-01-01 12:40Z
-Page 1 of 1, 26 items total
+Generated: 2027-01-01 20:49Z
+Page 1 of 1, 18 items total
 
+2027-01-01 18:53Z | Security Affairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control | - | https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html
+2027-01-01 18:29Z | Security Affairs | U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog | CVE-2026-160777 | https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html
+2027-01-01 16:59Z | Security Affairs | North Korea, Where Cybercrime Pays the State’s Bills | - | https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html
+2027-01-01 16:04Z | Zaufana Trzecia Strona | Weekendowa Lektura: odcinek 709 [2027-01-01]. Bierzcie i czytajcie | - | https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-709-2027-01-01-bierzcie-i-czytajcie/
+2027-01-01 13:31Z | BleepingComputer | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies | - | https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+2027-01-01 13:20Z | SANS ISC | Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st) | - | https://isc.sans.edu/diary/rss/33666
+2027-01-01 12:38Z | Security Affairs | Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor | - | https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html
 2027-01-01 11:34Z | Security Affairs | Cyberattacks Disrupt Services of European Banks | - | https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html
 2027-01-01 11:30Z | The Hacker News | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | - | https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 2027-01-01 11:20Z | The Hacker News | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | - | https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
@@ -12,19 +19,4 @@ Page 1 of 1, 26 items total
 2027-01-01 02:03Z | The Hacker News | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories | - | https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
 2026-12-31 20:56Z | BleepingComputer | Virginia declares state of emergency over escalating AI cyberattacks | - | https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
 2026-12-31 18:11Z | Security Affairs | AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion | - | https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html
-2026-12-31 16:14Z | BleepingComputer | Anthropic confirms failed cyberattacks amid Google AI breach | - | https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
-2026-12-31 15:49Z | BleepingComputer | Vail Resorts data breach exposed personal info of 8.9 million guests | - | https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
-2026-12-31 15:17Z | The Hacker News | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | - | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
-2026-12-31 14:52Z | Security Affairs | U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog | CVE-2026-107101 CVE-2026-13403 CVE-2026-94182 | https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html
-2026-12-31 14:45Z | BleepingComputer | Zoho confirms data breach after hackers compromise employee accounts | - | https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
-2026-12-31 14:37Z | The Record | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand | - | https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
-2026-12-31 14:15Z | The Record | France pulls the plug on state websites amid ‘unprecedented’ hacks | - | https://therecord.media/france-cyberattacks-website-offline
 2026-12-31 14:00Z | CERT Polska | Working on CTI across borders | - | https://cert.pl/en/posts/2026/12/working-on-cti-accross-borders/
-2026-12-31 13:15Z | The Record | Spanish soccer federation hit by cyberattack ahead of winter transfer window | - | https://therecord.media/spain-football-rfef-cyberattack
-2026-12-31 12:39Z | SANS ISC | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) | - | https://isc.sans.edu/diary/rss/33664
-2026-12-31 11:54Z | The Hacker News | GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions | - | https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
-2026-12-31 11:00Z | The Record | European banks shut off online services as cyberattacks surge | - | https://therecord.media/european-banks-shut-online-services-amid-ai-fears
-2026-12-31 10:47Z | SecurityWeek | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor | - | https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
-2026-12-31 10:35Z | Security Affairs | US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration | - | https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html
-2026-12-31 10:30Z | SecurityWeek | Third VMware vCenter Flaw Flagged as Exploited in Two Months | CVE-2026-149566 | https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
-2026-12-31 10:11Z | SecurityWeek | Zoho Customer Data Exfiltrated in Social Engineering Attack | - | https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
