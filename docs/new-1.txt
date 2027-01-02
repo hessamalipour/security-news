@@ -1,7 +1,8 @@
 NEW (last 24 hours)
-Generated: 2027-01-01 20:49Z
-Page 1 of 1, 18 items total
+Generated: 2027-01-02 01:56Z
+Page 1 of 1, 16 items total
 
+2027-01-01 21:11Z | Security Affairs | Zoho Confirms Employee Credentials Stolen in Social Engineering Attack | - | https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html
 2027-01-01 18:53Z | Security Affairs | Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control | - | https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html
 2027-01-01 18:29Z | Security Affairs | U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog | CVE-2026-160777 | https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html
 2027-01-01 16:59Z | Security Affairs | North Korea, Where Cybercrime Pays the State’s Bills | - | https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html
@@ -17,6 +18,3 @@ Page 1 of 1, 18 items total
 2027-01-01 06:54Z | The Hacker News | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | - | https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
 2027-01-01 05:47Z | The Hacker News | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation | CVE-2026-160777 | https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
 2027-01-01 02:03Z | The Hacker News | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories | - | https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
-2026-12-31 20:56Z | BleepingComputer | Virginia declares state of emergency over escalating AI cyberattacks | - | https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
-2026-12-31 18:11Z | Security Affairs | AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion | - | https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html
-2026-12-31 14:00Z | CERT Polska | Working on CTI across borders | - | https://cert.pl/en/posts/2026/12/working-on-cti-accross-borders/

@@ -1399,6 +1399,15 @@
 "source": "Security Affairs",
 "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control"
 },
+"Security Affairs|https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html": {
+"cves": [],
+"date": "2027-01-01T21:11:46+00:00",
+"first_seen": "2027-01-02T01:56:47.054852+00:00",
+"important": false,
+"link": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+"source": "Security Affairs",
+"title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack"
+},
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
 "date": "2026-12-28T09:04:53+00:00",
@@ -2825,55 +2834,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2027-01-01T13:31:39+00:00"
 },
 "CERT Polska": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2027-01-01T13:20:57+00:00"
 },
 "Security Affairs": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
-"newest": "2027-01-01T18:53:42+00:00"
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"newest": "2027-01-01T21:11:46+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2027-01-01T11:30:00+00:00"
 },
 "The Record": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2027-01-01T20:49:52.965051+00:00",
+"last_ok": "2027-01-02T01:56:47.054852+00:00",
 "newest": "2027-01-01T16:04:12+00:00"
 }
 }
