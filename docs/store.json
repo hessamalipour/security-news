@@ -2570,6 +2570,17 @@
 "source": "The Hacker News",
 "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
 },
+"The Hacker News|https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
+"cves": [
+"CVE-2026-132519"
+],
+"date": "2027-01-02T01:52:58+00:00",
+"first_seen": "2027-01-02T09:00:27.653008+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"source": "The Hacker News",
+"title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
+},
 "The Hacker News|https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
 "cves": [],
 "date": "2027-01-01T11:20:28+00:00",
@@ -2834,55 +2845,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2027-01-01T13:31:39+00:00"
 },
 "CERT Polska": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2027-01-01T13:20:57+00:00"
 },
 "Security Affairs": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2027-01-01T21:11:46+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
-"newest": "2027-01-01T11:30:00+00:00"
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"newest": "2027-01-02T01:52:58+00:00"
 },
 "The Record": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2027-01-02T01:56:47.054852+00:00",
+"last_ok": "2027-01-02T09:00:27.653008+00:00",
 "newest": "2027-01-01T16:04:12+00:00"
 }
 }
