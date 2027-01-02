@@ -281,6 +281,15 @@
 "source": "BleepingComputer",
 "title": "Red Hat takes Ansible Galaxy offline following security breach"
 },
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/": {
+"cves": [],
+"date": "2027-01-02T16:04:44+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+"source": "BleepingComputer",
+"title": "Roblox warns of malicious games that can hack players' Windows PCs"
+},
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
 "cves": [],
 "date": "2026-12-27T15:37:46+00:00",
@@ -298,6 +307,15 @@
 "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
 "source": "BleepingComputer",
 "title": "Singapore healthcare data breach impacts 1.1 million people"
+},
+"BleepingComputer|https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/": {
+"cves": [],
+"date": "2027-01-02T15:11:21+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": true,
+"link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+"source": "BleepingComputer",
+"title": "The biggest cybersecurity and cyberattack stories of 2026"
 },
 "BleepingComputer|https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
 "cves": [],
@@ -1407,6 +1425,33 @@
 "link": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
 "source": "Security Affairs",
 "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack"
+},
+"Security Affairs|https://securityaffairs.com/207043/security/one-in-three-iphones-exposed-as-d0wnp0ur-exploit-kit-goes-live.html": {
+"cves": [],
+"date": "2027-01-02T09:22:51+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://securityaffairs.com/207043/security/one-in-three-iphones-exposed-as-d0wnp0ur-exploit-kit-goes-live.html",
+"source": "Security Affairs",
+"title": "One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live"
+},
+"Security Affairs|https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html": {
+"cves": [],
+"date": "2027-01-02T10:51:51+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+"source": "Security Affairs",
+"title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks"
+},
+"Security Affairs|https://securityaffairs.com/207082/cyber-crime/anubis-leak-exposes-part-of-the-french-criminal-file-against-telegram-founder-pavel-durov.html": {
+"cves": [],
+"date": "2027-01-02T14:59:23+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://securityaffairs.com/207082/cyber-crime/anubis-leak-exposes-part-of-the-french-criminal-file-against-telegram-founder-pavel-durov.html",
+"source": "Security Affairs",
+"title": "Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov"
 },
 "SecurityWeek|https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
 "cves": [],
@@ -2541,6 +2586,15 @@
 "source": "The Hacker News",
 "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count"
 },
+"The Hacker News|https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html": {
+"cves": [],
+"date": "2027-01-02T12:30:52+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+"source": "The Hacker News",
+"title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down"
+},
 "The Hacker News|https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
 "cves": [],
 "date": "2027-01-01T10:32:44+00:00",
@@ -2570,10 +2624,26 @@
 "source": "The Hacker News",
 "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
 },
+"The Hacker News|https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": {
+"cves": [],
+"date": "2027-01-02T12:00:38+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": true,
+"link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+"source": "The Hacker News",
+"title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software"
+},
+"The Hacker News|https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html": {
+"cves": [],
+"date": "2027-01-02T12:25:16+00:00",
+"first_seen": "2027-01-02T16:10:56.789675+00:00",
+"important": false,
+"link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+"source": "The Hacker News",
+"title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses"
+},
 "The Hacker News|https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
-"cves": [
-"CVE-2026-132519"
-],
+"cves": [],
 "date": "2027-01-02T01:52:58+00:00",
 "first_seen": "2027-01-02T09:00:27.653008+00:00",
 "important": false,
@@ -2845,55 +2915,55 @@
 },
 "sources": {
 "BleepingComputer": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
-"newest": "2027-01-01T13:31:39+00:00"
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
+"newest": "2027-01-02T16:04:44+00:00"
 },
 "CERT Polska": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T14:00:00+00:00"
 },
 "CISA KEV": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T00:00:00+00:00"
 },
 "Check Point Research": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-28T14:50:18+00:00"
 },
 "Help Net Security": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T06:00:49+00:00"
 },
 "Niebezpiecznik": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-30T20:29:22+00:00"
 },
 "SANS ISC": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2027-01-01T13:20:57+00:00"
 },
 "Security Affairs": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
-"newest": "2027-01-01T21:11:46+00:00"
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
+"newest": "2027-01-02T14:59:23+00:00"
 },
 "SecurityWeek": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T10:47:21+00:00"
 },
 "Sekurak": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T09:45:47+00:00"
 },
 "The Hacker News": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
-"newest": "2027-01-02T01:52:58+00:00"
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
+"newest": "2027-01-02T12:30:52+00:00"
 },
 "The Record": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2026-12-31T14:37:00+00:00"
 },
 "Zaufana Trzecia Strona": {
-"last_ok": "2027-01-02T09:00:27.653008+00:00",
+"last_ok": "2027-01-02T16:10:56.789675+00:00",
 "newest": "2027-01-01T16:04:12+00:00"
 }
 }

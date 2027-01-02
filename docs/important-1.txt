@@ -1,7 +1,9 @@
 STILL IMPORTANT (last 14 days)
-Generated: 2027-01-02 09:00Z
-Page 1 of 1, 76 items total
+Generated: 2027-01-02 16:10Z
+Page 1 of 1, 78 items total
 
+2027-01-02 15:11Z | BleepingComputer | The biggest cybersecurity and cyberattack stories of 2026 | - | https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/
+2027-01-02 12:00Z | The Hacker News | Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software | - | https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html
 2027-01-01 16:04Z | Zaufana Trzecia Strona | Weekendowa Lektura: odcinek 709 [2027-01-01]. Bierzcie i czytajcie | - | https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-709-2027-01-01-bierzcie-i-czytajcie/
 2027-01-01 11:30Z | The Hacker News | AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count | - | https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 2026-12-31 15:17Z | The Hacker News | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | - | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
